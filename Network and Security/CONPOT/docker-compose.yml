@@ -1,0 +1,11 @@
+services:
+  conpot:
+    image: honeynet/conpot:latest
+    container_name: conpot
+    restart: unless-stopped
+    ports:
+      - "44818:44818"
+      - "502:5020"
+      - "8081:8800"
+      - "102:10201"
+      - "161:16100/udp"
