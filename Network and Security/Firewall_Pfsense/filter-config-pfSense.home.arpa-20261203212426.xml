@@ -1,0 +1,672 @@
+
+<filter>
+	<rule>
+		<id></id>
+		<tracker>1795717228</tracker>
+		<type>pass</type>
+		<interface>lan</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<protocol>icmp</protocol>
+		<icmptype>echoreq</icmptype>
+		<source>
+			<network>lan</network>
+		</source>
+		<destination>
+			<network>lanip</network>
+		</destination>
+		<descr><![CDATA[ping al gateway]]></descr>
+		<updated>
+			<time>1795717228</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<created>
+			<time>1795717228</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+	</rule>
+	<rule>
+		<type>pass</type>
+		<ipprotocol>inet</ipprotocol>
+		<descr><![CDATA[Default allow LAN to any rule]]></descr>
+		<interface>lan</interface>
+		<tracker>0100000101</tracker>
+		<source>
+			<network>lan</network>
+		</source>
+		<destination>
+			<any></any>
+		</destination>
+		<disabled></disabled>
+	</rule>
+	<rule>
+		<type>pass</type>
+		<ipprotocol>inet6</ipprotocol>
+		<descr><![CDATA[Default allow LAN IPv6 to any rule]]></descr>
+		<interface>lan</interface>
+		<tracker>0100000102</tracker>
+		<source>
+			<network>lan</network>
+		</source>
+		<destination>
+			<any></any>
+		</destination>
+		<disabled></disabled>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1790646358</tracker>
+		<type>pass</type>
+		<interface>lan</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<protocol>tcp</protocol>
+		<source>
+			<network>lanip</network>
+		</source>
+		<destination>
+			<any></any>
+			<port>443</port>
+		</destination>
+		<descr><![CDATA[salida https clima]]></descr>
+		<updated>
+			<time>1790646358</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<created>
+			<time>1790646358</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+		<disabled></disabled>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1790646743</tracker>
+		<type>block</type>
+		<interface>lan</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<source>
+			<network>lanip</network>
+		</source>
+		<destination>
+			<any></any>
+		</destination>
+		<descr><![CDATA[block todo lo que no este autorizado]]></descr>
+		<created>
+			<time>1790646743</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+		<updated>
+			<time>1790646853</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<disabled></disabled>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1790647038</tracker>
+		<type>pass</type>
+		<interface>lan</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<protocol>udp</protocol>
+		<source>
+			<network>lanip</network>
+		</source>
+		<destination>
+			<any></any>
+			<port>53</port>
+		</destination>
+		<descr><![CDATA[habilita el DNS para pasar por nombre y no solo ip]]></descr>
+		<updated>
+			<time>1790647038</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<created>
+			<time>1790647038</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+		<disabled></disabled>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1796318314</tracker>
+		<type>block</type>
+		<interface>opt2</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<source>
+			<any></any>
+		</source>
+		<destination>
+			<any></any>
+		</destination>
+		<descr><![CDATA[bloqueo]]></descr>
+		<updated>
+			<time>1796318314</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<created>
+			<time>1796318314</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+		<disabled></disabled>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1793645439</tracker>
+		<type>pass</type>
+		<interface>opt2</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<source>
+			<any></any>
+		</source>
+		<destination>
+			<any></any>
+		</destination>
+		<descr></descr>
+		<created>
+			<time>1793645439</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+		<updated>
+			<time>1793645712</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<disabled></disabled>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1795716183</tracker>
+		<type>pass</type>
+		<interface>opt2</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<protocol>tcp</protocol>
+		<source>
+			<network>opt2</network>
+		</source>
+		<destination>
+			<address>wazuh_server</address>
+			<port>wazuh_port</port>
+		</destination>
+		<descr><![CDATA[wazhu agent]]></descr>
+		<created>
+			<time>1795716183</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+		<updated>
+			<time>1795716785</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1795716231</tracker>
+		<type>pass</type>
+		<interface>opt2</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<protocol>tcp/udp</protocol>
+		<source>
+			<address>LOGIX_ECHO</address>
+		</source>
+		<destination>
+			<address>HMI_PC</address>
+			<port>EIP_PORT</port>
+		</destination>
+		<descr><![CDATA[Respuestas y E/S EtherNet/IP]]></descr>
+		<created>
+			<time>1795716231</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+		<updated>
+			<time>1795716901</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1795716935</tracker>
+		<type>pass</type>
+		<interface>opt2</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<protocol>icmp</protocol>
+		<icmptype>echoreq</icmptype>
+		<source>
+			<network>opt2</network>
+		</source>
+		<destination>
+			<network>opt2ip</network>
+		</destination>
+		<descr><![CDATA[Ping al gateway]]></descr>
+		<created>
+			<time>1795716935</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+		<updated>
+			<time>1795730747</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1796323794</tracker>
+		<type>pass</type>
+		<interface>opt3</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<protocol>tcp</protocol>
+		<source>
+			<address>HMI_PC</address>
+		</source>
+		<destination>
+			<address>wazuh_server</address>
+		</destination>
+		<descr><![CDATA[wazuh]]></descr>
+		<updated>
+			<time>1796323794</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<created>
+			<time>1796323794</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1796323793</tracker>
+		<type>pass</type>
+		<interface>opt3</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<protocol>tcp</protocol>
+		<source>
+			<address>HMI_PC</address>
+		</source>
+		<destination>
+			<address>wazuh_server</address>
+		</destination>
+		<descr><![CDATA[wazuh]]></descr>
+		<updated>
+			<time>1796323793</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<created>
+			<time>1796323793</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1796320485</tracker>
+		<type>block</type>
+		<interface>opt3</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<source>
+			<any></any>
+		</source>
+		<destination>
+			<any></any>
+		</destination>
+		<descr></descr>
+		<created>
+			<time>1796320485</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+		<updated>
+			<time>1796320498</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<disabled></disabled>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1795717877</tracker>
+		<type>pass</type>
+		<interface>opt3</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<protocol>tcp</protocol>
+		<source>
+			<address>HMI_PC</address>
+		</source>
+		<destination>
+			<address>LOGIX_ECHO</address>
+			<port>4842</port>
+		</destination>
+		<descr><![CDATA[Optix a OPC UA de Olympus]]></descr>
+		<updated>
+			<time>1795717877</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<created>
+			<time>1795717877</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1793645454</tracker>
+		<type>pass</type>
+		<interface>opt3</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<source>
+			<any></any>
+		</source>
+		<destination>
+			<any></any>
+		</destination>
+		<descr></descr>
+		<created>
+			<time>1793645454</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+		<updated>
+			<time>1793645619</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<disabled></disabled>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1795543408</tracker>
+		<type>pass</type>
+		<interface>opt3</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<protocol>tcp</protocol>
+		<source>
+			<network>opt3</network>
+		</source>
+		<destination>
+			<address>192.168.30.2</address>
+			<port>5000</port>
+		</destination>
+		<descr><![CDATA[APi clima]]></descr>
+		<updated>
+			<time>1795543408</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<created>
+			<time>1795543408</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1795716481</tracker>
+		<type>pass</type>
+		<interface>opt3</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<protocol>tcp</protocol>
+		<source>
+			<address>HMI_PC</address>
+		</source>
+		<destination>
+			<address>wazuh_server</address>
+			<port>5000</port>
+		</destination>
+		<descr></descr>
+		<updated>
+			<time>1795716481</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<created>
+			<time>1795716481</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1795716605</tracker>
+		<type>pass</type>
+		<interface>opt3</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<protocol>tcp/udp</protocol>
+		<source>
+			<address>HMI_PC</address>
+		</source>
+		<destination>
+			<address>LOGIX_ECHO</address>
+			<port>EIP_PORT</port>
+		</destination>
+		<descr><![CDATA[Studio 5000 / Optix a Logix Echo]]></descr>
+		<updated>
+			<time>1795716605</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<created>
+			<time>1795716605</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1795716647</tracker>
+		<type>pass</type>
+		<interface>opt3</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<protocol>icmp</protocol>
+		<icmptype>any</icmptype>
+		<source>
+			<network>opt3</network>
+		</source>
+		<destination>
+			<network>opt3</network>
+		</destination>
+		<descr><![CDATA[Ping al gateway]]></descr>
+		<updated>
+			<time>1795716647</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<created>
+			<time>1795716647</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+	</rule>
+	<rule>
+		<id></id>
+		<tracker>1795716695</tracker>
+		<type>pass</type>
+		<interface>opt3</interface>
+		<ipprotocol>inet</ipprotocol>
+		<tag></tag>
+		<tagged></tagged>
+		<max></max>
+		<max-src-nodes></max-src-nodes>
+		<max-src-conn></max-src-conn>
+		<max-src-states></max-src-states>
+		<statetimeout></statetimeout>
+		<statepolicy></statepolicy>
+		<statetype><![CDATA[keep state]]></statetype>
+		<os></os>
+		<protocol>icmp</protocol>
+		<icmptype>any</icmptype>
+		<source>
+			<network>opt3</network>
+		</source>
+		<destination>
+			<address>LOGIX_ECHO</address>
+		</destination>
+		<descr><![CDATA[Ping a la PC de OT]]></descr>
+		<updated>
+			<time>1795716695</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</updated>
+		<created>
+			<time>1795716695</time>
+			<username><![CDATA[admin@192.168.30.2 (Local Database)]]></username>
+		</created>
+	</rule>
+</filter>

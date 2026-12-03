@@ -1,0 +1,46 @@
+
+<interfaces>
+	<wan>
+		<enable></enable>
+		<if>em0</if>
+		<descr><![CDATA[WAN]]></descr>
+		<ipaddr>dhcp</ipaddr>
+		<ipaddrv6>dhcp6</ipaddrv6>
+		<blockbogons></blockbogons>
+		<dhcphostname></dhcphostname>
+		<dhcp6-duid></dhcp6-duid>
+		<dhcp6-ia-pd-len>0</dhcp6-ia-pd-len>
+		<subnet></subnet>
+		<gateway></gateway>
+		<media></media>
+		<mediaopt></mediaopt>
+	</wan>
+	<lan>
+		<lan></lan>
+		<if>em1</if>
+		<enable></enable>
+		<ipaddr>192.168.30.1</ipaddr>
+		<subnet>24</subnet>
+		<gateway></gateway>
+		<ipaddrv6></ipaddrv6>
+		<subnetv6></subnetv6>
+		<gatewayv6></gatewayv6>
+		<descr><![CDATA[LAN]]></descr>
+	</lan>
+	<opt2>
+		<descr><![CDATA[OPT2]]></descr>
+		<if>em2</if>
+		<enable></enable>
+		<spoofmac></spoofmac>
+		<ipaddr>192.168.10.1</ipaddr>
+		<subnet>24</subnet>
+	</opt2>
+	<opt3>
+		<descr><![CDATA[OPT3]]></descr>
+		<if>em3</if>
+		<enable></enable>
+		<spoofmac></spoofmac>
+		<ipaddr>192.168.20.1</ipaddr>
+		<subnet>24</subnet>
+	</opt3>
+</interfaces>
