@@ -1,0 +1,58 @@
+BaseTag,ExpandedTag,DataType,MatrixFrequency,DirectionInMatrix,DescriptionInMatrix,OutputFile,Provenance
+VFD_Speed_Ref,HVAC1_VFD_Speed_Ref,REAL,500 ms (OPC UA),Escritura,Referencia de velocidad enviada por el controlador PID,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_Speed_Ref,HVAC2_VFD_Speed_Ref,REAL,500 ms (OPC UA),Escritura,Referencia de velocidad enviada por el controlador PID,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_CMD_Start,HVAC1_VFD_CMD_Start,BOOL,500 ms (OPC UA),Escritura,Comando lógico para arrancar el ventilador,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_CMD_Start,HVAC2_VFD_CMD_Start,BOOL,500 ms (OPC UA),Escritura,Comando lógico para arrancar el ventilador,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_CMD_Stop,HVAC1_VFD_CMD_Stop,BOOL,500 ms (OPC UA),Escritura,Comando lógico para detener el ventilador,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_CMD_Stop,HVAC2_VFD_CMD_Stop,BOOL,500 ms (OPC UA),Escritura,Comando lógico para detener el ventilador,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_CMD_Reset,HVAC1_VFD_CMD_Reset,BOOL,500 ms (OPC UA),Escritura,Comando para borrar fallas/alarmas a distancia,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_CMD_Reset,HVAC2_VFD_CMD_Reset,BOOL,500 ms (OPC UA),Escritura,Comando para borrar fallas/alarmas a distancia,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_Speed_Read,HVAC1_VFD_Speed_Read,REAL,500 ms (OPC UA),Lectura,Velocidad real a la que se está girando,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_Speed_Read,HVAC2_VFD_Speed_Read,REAL,500 ms (OPC UA),Lectura,Velocidad real a la que se está girando,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_Power_kW,HVAC1_VFD_Power_kW,REAL,500 ms (OPC UA),Lectura,Consumo de potencia activa en tiempo real,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_Power_kW,HVAC2_VFD_Power_kW,REAL,500 ms (OPC UA),Lectura,Consumo de potencia activa en tiempo real,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_Current_A,HVAC1_VFD_Current_A,REAL,500 ms (OPC UA),Lectura,Corriente suministrada al motor,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_Current_A,HVAC2_VFD_Current_A,REAL,500 ms (OPC UA),Lectura,Corriente suministrada al motor,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_Volt,HVAC1_VFD_Volt,REAL,500 ms (OPC UA),Lectura,Voltaje para monitoreo de Salud eléctrica,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_Volt,HVAC2_VFD_Volt,REAL,500 ms (OPC UA),Lectura,Voltaje para monitoreo de Salud eléctrica,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_Status,HVAC1_VFD_Status,BOOL,500 ms (OPC UA),Lectura,Confirmación de que el variador está operando el motor,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_Status,HVAC2_VFD_Status,BOOL,500 ms (OPC UA),Lectura,Confirmación de que el variador está operando el motor,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_Error,HVAC1_VFD_Error,BOOL,100 ms (OPC UA),Lectura,Bit que se enciende si el VFD se bloquea por un error,alarms_100ms.csv,SIMULATED; no physical PLC connection
+VFD_Error,HVAC2_VFD_Error,BOOL,100 ms (OPC UA),Lectura,Bit que se enciende si el VFD se bloquea por un error,alarms_100ms.csv,SIMULATED; no physical PLC connection
+VFD_Ready,HVAC1_VFD_Ready,BOOL,500 ms (OPC UA),Lectura,Indica que el variador está listo para arrancar,plc_500ms.csv,SIMULATED; no physical PLC connection
+VFD_Ready,HVAC2_VFD_Ready,BOOL,500 ms (OPC UA),Lectura,Indica que el variador está listo para arrancar,plc_500ms.csv,SIMULATED; no physical PLC connection
+CRAC_Temp_Retorno,HVAC1_CRAC_Temp_Retorno,REAL,500 ms (OPC UA),Lectura,Temperatura del aire caliente que regresa a la unidad (Feedback del PID),plc_500ms.csv,SIMULATED; no physical PLC connection
+CRAC_Temp_Retorno,HVAC2_CRAC_Temp_Retorno,REAL,500 ms (OPC UA),Lectura,Temperatura del aire caliente que regresa a la unidad (Feedback del PID),plc_500ms.csv,SIMULATED; no physical PLC connection
+CRAC_Temp_Sum,HVAC1_CRAC_Temp_Sum,REAL,500 ms (OPC UA),Lectura,Temperatura del aire frío inyectado bajo el piso falso,plc_500ms.csv,SIMULATED; no physical PLC connection
+CRAC_Temp_Sum,HVAC2_CRAC_Temp_Sum,REAL,500 ms (OPC UA),Lectura,Temperatura del aire frío inyectado bajo el piso falso,plc_500ms.csv,SIMULATED; no physical PLC connection
+CRAC_Alarma_Filtro,HVAC1_CRAC_Alarma_Filtro,BOOL,100 ms (OPC UA),Lectura,Alarma de presostato: Filtros de aire obstruidos,alarms_100ms.csv,SIMULATED; no physical PLC connection
+CRAC_Alarma_Filtro,HVAC2_CRAC_Alarma_Filtro,BOOL,100 ms (OPC UA),Lectura,Alarma de presostato: Filtros de aire obstruidos,alarms_100ms.csv,SIMULATED; no physical PLC connection
+CRAC_Alarma_Flujo,HVAC1_CRAC_Alarma_Flujo,BOOL,100 ms (OPC UA),Lectura,Alarma de flujo: Pérdida de viento en el suministro,alarms_100ms.csv,SIMULATED; no physical PLC connection
+CRAC_Alarma_Flujo,HVAC2_CRAC_Alarma_Flujo,BOOL,100 ms (OPC UA),Lectura,Alarma de flujo: Pérdida de viento en el suministro,alarms_100ms.csv,SIMULATED; no physical PLC connection
+CRAC_Status,HVAC1_CRAC_Status,BOOL,500 ms (OPC UA),Lectura,Confirmación de que el equipo Liebert está conectado,plc_500ms.csv,SIMULATED; no physical PLC connection
+CRAC_Status,HVAC2_CRAC_Status,BOOL,500 ms (OPC UA),Lectura,Confirmación de que el equipo Liebert está conectado,plc_500ms.csv,SIMULATED; no physical PLC connection
+RACK_Carga_kW,RACK1_RACK_Carga_kW,REAL,1 segundo,Contexto,Consumo térmico total en tiempo real del rack (Generado por el perfil horario simulado),racks_1s.csv,SIMULATED; no physical PLC connection
+RACK_Carga_kW,RACK2_RACK_Carga_kW,REAL,1 segundo,Contexto,Consumo térmico total en tiempo real del rack (Generado por el perfil horario simulado),racks_1s.csv,SIMULATED; no physical PLC connection
+RACK_Carga_kW,RACK3_RACK_Carga_kW,REAL,1 segundo,Contexto,Consumo térmico total en tiempo real del rack (Generado por el perfil horario simulado),racks_1s.csv,SIMULATED; no physical PLC connection
+RACK_Carga_kW,RACK4_RACK_Carga_kW,REAL,1 segundo,Contexto,Consumo térmico total en tiempo real del rack (Generado por el perfil horario simulado),racks_1s.csv,SIMULATED; no physical PLC connection
+RACK_Puerta_Pasillo,RACK1_RACK_Puerta_Pasillo,BOOL,500 ms (OPC UA),Lectura,Sensor magnético de puerta del pasillo de contención,plc_500ms.csv,SIMULATED; no physical PLC connection
+RACK_Puerta_Pasillo,RACK2_RACK_Puerta_Pasillo,BOOL,500 ms (OPC UA),Lectura,Sensor magnético de puerta del pasillo de contención,plc_500ms.csv,SIMULATED; no physical PLC connection
+RACK_Puerta_Pasillo,RACK3_RACK_Puerta_Pasillo,BOOL,500 ms (OPC UA),Lectura,Sensor magnético de puerta del pasillo de contención,plc_500ms.csv,SIMULATED; no physical PLC connection
+RACK_Puerta_Pasillo,RACK4_RACK_Puerta_Pasillo,BOOL,500 ms (OPC UA),Lectura,Sensor magnético de puerta del pasillo de contención,plc_500ms.csv,SIMULATED; no physical PLC connection
+RACK_Alarma_Puerta,RACK1_RACK_Alarma_Puerta,BOOL,100 ms (OPC UA),Lectura,"En caso de estar la puerta abierta, activar alarma como protocolo de prevención",alarms_100ms.csv,SIMULATED; no physical PLC connection
+RACK_Alarma_Puerta,RACK2_RACK_Alarma_Puerta,BOOL,100 ms (OPC UA),Lectura,"En caso de estar la puerta abierta, activar alarma como protocolo de prevención",alarms_100ms.csv,SIMULATED; no physical PLC connection
+RACK_Alarma_Puerta,RACK3_RACK_Alarma_Puerta,BOOL,100 ms (OPC UA),Lectura,"En caso de estar la puerta abierta, activar alarma como protocolo de prevención",alarms_100ms.csv,SIMULATED; no physical PLC connection
+RACK_Alarma_Puerta,RACK4_RACK_Alarma_Puerta,BOOL,100 ms (OPC UA),Lectura,"En caso de estar la puerta abierta, activar alarma como protocolo de prevención",alarms_100ms.csv,SIMULATED; no physical PLC connection
+RACK_Alarma_Humo,RACK1_RACK_Alarma_Humo,BOOL,100 ms (OPC UA),Lectura,Detector de humo/fuego dentro del gabinete,alarms_100ms.csv,SIMULATED; no physical PLC connection
+RACK_Alarma_Humo,RACK2_RACK_Alarma_Humo,BOOL,100 ms (OPC UA),Lectura,Detector de humo/fuego dentro del gabinete,alarms_100ms.csv,SIMULATED; no physical PLC connection
+RACK_Alarma_Humo,RACK3_RACK_Alarma_Humo,BOOL,100 ms (OPC UA),Lectura,Detector de humo/fuego dentro del gabinete,alarms_100ms.csv,SIMULATED; no physical PLC connection
+RACK_Alarma_Humo,RACK4_RACK_Alarma_Humo,BOOL,100 ms (OPC UA),Lectura,Detector de humo/fuego dentro del gabinete,alarms_100ms.csv,SIMULATED; no physical PLC connection
+PIDE_SetPoint,PIDE_SetPoint,REAL,500 ms (OPC UA),Escritura,Temperatura objetivo del aire de retorno,plc_500ms.csv,SIMULATED; no physical PLC connection
+PIDE_CV_Salida,PIDE_CV_Salida,REAL,500 ms (OPC UA),Cálculo,Salida de control hacia el variador,plc_500ms.csv,SIMULATED; no physical PLC connection
+PIDE_Modo_Auto,PIDE_Modo_Auto,BOOL,500 ms (OPC UA),Escritura,Selector para operar el sistema en Automático o Manual,plc_500ms.csv,SIMULATED; no physical PLC connection
+PIDE_Ganancia_Kp,PIDE_Ganancia_Kp,REAL,500 ms (OPC UA),Escritura,Ganancia Proporcional (Sintonización desde HMI),plc_500ms.csv,SIMULATED; no physical PLC connection
+PIDE_Ganancia_Ki,PIDE_Ganancia_Ki,REAL,500 ms (OPC UA),Escritura,Ganancia Integral (Sintonización desde HMI),plc_500ms.csv,SIMULATED; no physical PLC connection
+PIDE_Ganancia_Kd,PIDE_Ganancia_Kd,REAL,500 ms (OPC UA),Escritura,Ganancia Derivativa (Sintonización desde HMI),plc_500ms.csv,SIMULATED; no physical PLC connection
+PIDE_FF_Constante,PIDE_FF_Constante,REAL,500 ms (OPC UA),Escritura,Multiplicador de pre-alimentación (Feed-Forward Kff),plc_500ms.csv,SIMULATED; no physical PLC connection
+Temp_Exterior_API,Temp_Exterior_API,REAL,1 hora,Contexto,Temperatura exterior consumida de internet para anticipación climática,weather_1h.csv,SIMULATED; no physical PLC connection
+CRAC_Setpoint_Anticipativo,CRAC_Setpoint_Anticipativo,REAL,500 ms (OPC UA),Escritura,Setpoint modificado por la estrategia anticipativa basada en clima y carga,plc_500ms.csv,SIMULATED; no physical PLC connection

@@ -1,0 +1,302 @@
+{
+  "status": "SIMULATED_QA_PASS",
+  "start_utc": "2026-09-29 00:00:00+00:00",
+  "duration_s": 86400,
+  "source_matrix": "sources\\MatrizVariables.xlsx",
+  "source_base_tags": 29,
+  "source_matrix_sha256": "460e9bdf2a2383712c3fe63a98bc9f69fcd1346ffb26698a372be663c20b3918",
+  "generator_sha256": "d7eb6b039a19d93ad196eaf221a5e31d47fd617a0e5775c552265a4bd5d23a2e",
+  "expanded_matrix_signals": 57,
+  "files": {
+    "plc_500ms.csv": {
+      "rows": 172800,
+      "columns": [
+        "TimestampUTC",
+        "Elapsed_s",
+        "HVAC1_VFD_Speed_Ref",
+        "HVAC1_VFD_CMD_Start",
+        "HVAC1_VFD_CMD_Stop",
+        "HVAC1_VFD_CMD_Reset",
+        "HVAC1_VFD_Speed_Read",
+        "HVAC1_VFD_Power_kW",
+        "HVAC1_VFD_Current_A",
+        "HVAC1_VFD_Volt",
+        "HVAC1_VFD_Status",
+        "HVAC1_VFD_Ready",
+        "HVAC1_CRAC_Temp_Retorno",
+        "HVAC1_CRAC_Temp_Sum",
+        "HVAC1_CRAC_Status",
+        "HVAC2_VFD_Speed_Ref",
+        "HVAC2_VFD_CMD_Start",
+        "HVAC2_VFD_CMD_Stop",
+        "HVAC2_VFD_CMD_Reset",
+        "HVAC2_VFD_Speed_Read",
+        "HVAC2_VFD_Power_kW",
+        "HVAC2_VFD_Current_A",
+        "HVAC2_VFD_Volt",
+        "HVAC2_VFD_Status",
+        "HVAC2_VFD_Ready",
+        "HVAC2_CRAC_Temp_Retorno",
+        "HVAC2_CRAC_Temp_Sum",
+        "HVAC2_CRAC_Status",
+        "RACK1_RACK_Puerta_Pasillo",
+        "RACK2_RACK_Puerta_Pasillo",
+        "RACK3_RACK_Puerta_Pasillo",
+        "RACK4_RACK_Puerta_Pasillo",
+        "PIDE_SetPoint",
+        "PIDE_CV_Salida",
+        "PIDE_Modo_Auto",
+        "PIDE_Ganancia_Kp",
+        "PIDE_Ganancia_Ki",
+        "PIDE_Ganancia_Kd",
+        "PIDE_FF_Constante",
+        "CRAC_Setpoint_Anticipativo",
+        "HVAC_Active_Unit",
+        "Forecast_IT_kW_15min"
+      ]
+    },
+    "security_1s.csv": {
+      "rows": 86400,
+      "columns": [
+        "TimestampUTC",
+        "Elapsed_s",
+        "Room_Access_Granted",
+        "Room_Access_Denied",
+        "Room_Door_Open",
+        "Room_Door_Forced",
+        "Room_Access_Alarm_Latched",
+        "Room_Smoke_Test_Active",
+        "Room_Smoke_Alarm_Latched",
+        "Room_Alarm_Ack_Request",
+        "Room_Alarm_Reset_Request",
+        "Room_Alarm_Acknowledged",
+        "Room_Annunciator_Active"
+      ]
+    },
+    "alarms_100ms.csv": {
+      "rows": 864000,
+      "columns": [
+        "TimestampUTC",
+        "Elapsed_s",
+        "HVAC1_VFD_Error",
+        "HVAC1_CRAC_Alarma_Filtro",
+        "HVAC1_CRAC_Alarma_Flujo",
+        "HVAC2_VFD_Error",
+        "HVAC2_CRAC_Alarma_Filtro",
+        "HVAC2_CRAC_Alarma_Flujo",
+        "RACK1_RACK_Alarma_Puerta",
+        "RACK1_RACK_Alarma_Humo",
+        "RACK2_RACK_Alarma_Puerta",
+        "RACK2_RACK_Alarma_Humo",
+        "RACK3_RACK_Alarma_Puerta",
+        "RACK3_RACK_Alarma_Humo",
+        "RACK4_RACK_Alarma_Puerta",
+        "RACK4_RACK_Alarma_Humo"
+      ]
+    },
+    "racks_1s.csv": {
+      "rows": 86400,
+      "columns": [
+        "TimestampUTC",
+        "Elapsed_s",
+        "Total_IT_kW",
+        "Room_Cold_Aisle_C",
+        "Room_Return_C",
+        "HVAC_Supply_C",
+        "Outdoor_C",
+        "HVAC_Supply_Setpoint_C",
+        "Baseline_Cold_Aisle_C",
+        "Baseline_Max_Rack_Inlet_C",
+        "RACK1_RACK_Carga_kW",
+        "RACK1_Inlet_Bottom_C",
+        "RACK1_Inlet_Middle_C",
+        "RACK1_Inlet_Top_C",
+        "RACK1_Exhaust_C",
+        "RACK1_Inlet_RH_pct",
+        "RACK2_RACK_Carga_kW",
+        "RACK2_Inlet_Bottom_C",
+        "RACK2_Inlet_Middle_C",
+        "RACK2_Inlet_Top_C",
+        "RACK2_Exhaust_C",
+        "RACK2_Inlet_RH_pct",
+        "RACK3_RACK_Carga_kW",
+        "RACK3_Inlet_Bottom_C",
+        "RACK3_Inlet_Middle_C",
+        "RACK3_Inlet_Top_C",
+        "RACK3_Exhaust_C",
+        "RACK3_Inlet_RH_pct",
+        "RACK4_RACK_Carga_kW",
+        "RACK4_Inlet_Bottom_C",
+        "RACK4_Inlet_Middle_C",
+        "RACK4_Inlet_Top_C",
+        "RACK4_Exhaust_C",
+        "RACK4_Inlet_RH_pct"
+      ]
+    },
+    "outlets_1s.csv": {
+      "rows": 86400,
+      "columns": [
+        "TimestampUTC",
+        "Elapsed_s",
+        "OUTLET1_Airflow_m3s",
+        "OUTLET1_Supply_C",
+        "OUTLET1_Damper_pct",
+        "OUTLET2_Airflow_m3s",
+        "OUTLET2_Supply_C",
+        "OUTLET2_Damper_pct",
+        "OUTLET3_Airflow_m3s",
+        "OUTLET3_Supply_C",
+        "OUTLET3_Damper_pct",
+        "OUTLET4_Airflow_m3s",
+        "OUTLET4_Supply_C",
+        "OUTLET4_Damper_pct"
+      ]
+    },
+    "ups_1s.csv": {
+      "rows": 86400,
+      "columns": [
+        "TimestampUTC",
+        "Elapsed_s",
+        "UPS_Input_kW",
+        "UPS_Output_kW",
+        "UPS_Load_pct",
+        "UPS_Battery_SOC_pct",
+        "UPS_On_Battery",
+        "UPS_Mains_Available",
+        "UPS_Alarm",
+        "UPS_Battery_Charge_kW",
+        "UPS_Battery_Discharge_kW",
+        "UPS_Loss_kW"
+      ]
+    },
+    "hvac_1s.csv": {
+      "rows": 86400,
+      "columns": [
+        "TimestampUTC",
+        "Elapsed_s",
+        "HVAC1_Airflow_m3s",
+        "HVAC1_Sensible_Cooling_kW",
+        "HVAC1_Return_C",
+        "HVAC1_Supply_C",
+        "HVAC1_Operating",
+        "HVAC2_Airflow_m3s",
+        "HVAC2_Sensible_Cooling_kW",
+        "HVAC2_Return_C",
+        "HVAC2_Supply_C",
+        "HVAC2_Operating"
+      ]
+    },
+    "weather_1h.csv": {
+      "rows": 24,
+      "columns": [
+        "TimestampUTC",
+        "Elapsed_s",
+        "Temp_Exterior_API",
+        "Weather_Source"
+      ]
+    },
+    "forecast_targets_1min.csv": {
+      "rows": 1440,
+      "columns": [
+        "TimestampUTC",
+        "Elapsed_s",
+        "Current_Max_Rack_Inlet_C",
+        "Scheduled_Load_Forecast_15min_kW",
+        "Actual_Future_Peak_60s_C",
+        "Future_Peak_Delta_60s_C",
+        "Exceeds_27C_Within_60s",
+        "Exceeds_24C_Within_60s",
+        "Actual_Future_Peak_300s_C",
+        "Future_Peak_Delta_300s_C",
+        "Exceeds_27C_Within_300s",
+        "Exceeds_24C_Within_300s",
+        "Actual_Future_Peak_900s_C",
+        "Future_Peak_Delta_900s_C",
+        "Exceeds_27C_Within_900s",
+        "Exceeds_24C_Within_900s"
+      ]
+    },
+    "control_comparison_1min.csv": {
+      "rows": 1440,
+      "columns": [
+        "TimestampUTC",
+        "Elapsed_s",
+        "Total_IT_kW",
+        "Scheduled_Load_Forecast_15min_kW",
+        "Outdoor_C_Hourly_Held",
+        "Indoor_Feedback_Cold_Aisle_C",
+        "Anticipatory_Cold_Aisle_C",
+        "Indoor_Feedback_Max_Rack_Inlet_C",
+        "Anticipatory_Max_Rack_Inlet_C",
+        "Indoor_Feedback_Supply_Setpoint_C",
+        "Anticipatory_Supply_Setpoint_C",
+        "Indoor_Feedback_Fan_Request_pct",
+        "Anticipatory_Fan_Request_pct"
+      ]
+    }
+  },
+  "reference_hvac": {
+    "model_class": "Vertiv Liebert DSE DA085 reference, not installed equipment",
+    "net_sensible_capacity_kW_per_unit": 87.0,
+    "nominal_airflow_m3_s_per_unit": 4.90825348,
+    "source": "https://www.vertiv.com/en-us/products-catalog/thermal-management/room-cooling/da085-85kw/"
+  },
+  "assumptions": {
+    "four_racks": true,
+    "servers_per_rack": 20,
+    "hvac_units": 2,
+    "normal_running_units": 1,
+    "standby_units": 1,
+    "ups_count": 1,
+    "ups_rating_kW": 100.0,
+    "ups_battery_kWh": 100.0,
+    "ups_grid_and_charge_efficiency": 0.95,
+    "ups_battery_discharge_efficiency": 1.0,
+    "ups_charge_recovery_time_constant_s": 900,
+    "outlet_count": 4,
+    "room_heat_capacity_J_per_K": 1200000.0,
+    "electrical_supply_V_LL": 480,
+    "no_live_plc_or_opc_or_weather_connection": true
+  },
+  "security_demo": "Authorized and denied access, forced-door latch, rack-1 detector test. Acknowledgment silences annunciator; reset requires cleared input. No suppression, evacuation, HVAC shutdown, hardware lock or certified fire response. One-second inputs held in 100-ms rack alarm rows. Exact transitions in security_transitions.csv.",
+  "cadence_note": "100 ms alarms; 500 ms OPC-style tags; 1 s rack/UPS/outlet/HVAC plant; 1 min offline future labels; 1 h synthetic weather. Repeated values are normal when a source updates more slowly than polling.",
+  "comparison": {
+    "policies": [
+      "indoor_feedback",
+      "anticipatory"
+    ],
+    "shared_disturbances": [
+      "IT load",
+      "hourly held synthetic outdoor temperature",
+      "HVAC failure",
+      "filter fouling"
+    ],
+    "indoor_feedback": "22 C target, proportional supply setpoint and fan response to current cold aisle temperature",
+    "anticipatory": "same indoor feedback plus scheduled 15-minute IT load and current hourly outdoor temperature feedforward",
+    "max_rack_inlet_C": {
+      "indoor_feedback": 29.053815681573788,
+      "anticipatory": 26.883062223637065
+    },
+    "minutes_above_24C": {
+      "indoor_feedback": 4,
+      "anticipatory": 4
+    },
+    "not_a_validated_energy_saving_or_PID_D_comparison": true
+  },
+  "model_limit": "Operational HVAC sizing, room inventory, sensor locations, humidity and UPS parameters are scenario assumptions. The matched control comparison uses the same simplified two-HVAC plant, not calibrated field data. Feedforward uses current hourly synthetic weather, not an actual REST feed or weather forecast. Earlier single-CRAC CFD remains separate.",
+  "sha256": {
+    "plc_500ms.csv": "50735335efc2f91e6d399e443df83609824a4e3bef2a86df53385d4fa0d34f0b",
+    "security_1s.csv": "d4715e2e4f71fd48271c06c187fe6111ecfbe14578f3cf3ab59eb6857f93c8ab",
+    "alarms_100ms.csv": "e350bf79de172432efef722292446f3398e4dfde0ee44ac980b40164522bf59a",
+    "racks_1s.csv": "44f8a7b619eb5825880bc5d2f1c53438dfddd846766e99c5a211e6424457d64c",
+    "outlets_1s.csv": "287a1173e0e706c4003c63cdc952669a50453f657b7812f28ade40124b6525b0",
+    "ups_1s.csv": "1c9bd2861b93a3b06962f09d7fdc2b07833f2ca7ea1668309a8ecba5913295fa",
+    "hvac_1s.csv": "ee11178743e5da26bb6c4dc5b91ba2e5cc89551baa975cf4753e002f5ded1e57",
+    "weather_1h.csv": "47ce7dbbfcbddadaabb52c1393b363e9749cb29b16543831ce293d48a6b68663",
+    "forecast_targets_1min.csv": "8a13815224202b606ffab368d8fca11fb61aabac87081cebf0541af36f115b6b",
+    "control_comparison_1min.csv": "87422b426d47387ca5cd7df4adf6cc89e6d5f49c8a9c2cad5809286c33a427bb",
+    "signal_catalog.csv": "f4545ea2c5d2d4255110a365f0da39055e002a547546437deb0243a054ea2e9e",
+    "scenario_events.csv": "1f664ec68ced3583329f89a5e5e8db0e8f7579c928e533c2637abfd80e99fb63",
+    "security_transitions.csv": "414c64d870b02c73772792f6988af1659d58eda1d20943b90d644b2dd04a20ee"
+  }
+}
