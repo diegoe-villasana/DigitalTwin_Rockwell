@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>Demo3D.Components</AssemblyName>
+    <RootNamespace>Demo3D.Components</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Demo3D.Common" HintPath="C:\Program Files (x86)\Emulate3D 2026\Demo3D.Common.dll" Private="false" />
+    <Reference Include="Demo3D.Core" HintPath="C:\Program Files (x86)\Emulate3D 2026\Demo3D.Core.dll" Private="false" />
+    <Reference Include="Demo3D.EventQueue" HintPath="C:\Program Files (x86)\Emulate3D 2026\Demo3D.EventQueue.dll" Private="false" />
+    <Reference Include="Demo3D.IO" HintPath="C:\Program Files (x86)\Emulate3D 2026\Demo3D.IO.dll" Private="false" />
+    <Reference Include="PLC" HintPath="C:\Program Files (x86)\Emulate3D 2026\PLC.dll" Private="false" />
+    <Reference Include="CT" HintPath="C:\Program Files (x86)\Emulate3D 2026\CT.dll" Private="false" />
+    <Reference Include="CT.Core" HintPath="C:\Program Files (x86)\Emulate3D 2026\CT.Core.dll" Private="false" />
+  </ItemGroup>
+</Project>
