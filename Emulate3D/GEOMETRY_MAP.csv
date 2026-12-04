@@ -1,0 +1,7 @@
+FreeCADName,FreeCADLabel,Parent,ExportFile,OpenFOAMPatchOrZone,Units,BBox,Transform,Status
+Solid238,RHS_CM_161202_1_2,LinkGroup036,RHS_CPU1_Solid238.obj,CPU1FinZone,m,"(0.061738 0.00991 -0.642237) to (0.139741 0.03544 -0.534234)","Rotate Y 180 deg; translate (-0.01787 0 -0.851808)",Verified
+Solid237,RHS_CM_161202_1_1,LinkGroup036,RHS_CPU2_Solid237.obj,CPU2FinZone,m,"(-0.137752 0.00991 -0.642237) to (-0.0597491 0.03544 -0.534234)","Rotate Y 180 deg; translate (-0.01787 0 -0.851808)",Verified
+M1030207_DUCT_ASSY,M1030207_DUCT_ASSY,Server assembly,Homogenized,CPUGuideBypassZone,m,"CPU station z=-0.680 to -0.510",Streamwise Darcy resistance,Calibrated
+Rack42U,42U 19-inch rack,Rack baseline,rack_geometry.vtm,Rack enclosure,m,"0.600 W x 2.000 H x 1.200 D",None,Verified
+Olympus_01_to_20,Olympus 1U hollow modules,Rack42U,rack_geometry.vtm,U1-U20,m,"0.4826 W x 0.04445 H x 0.800 D each",Front-to-rear,Verified
+Blanking_U21_U42,Individual blanking panels,Rack42U,rack_geometry.vtm,U21-U42,m,"0.4826 W x 0.04445 H each",Front rails,Verified

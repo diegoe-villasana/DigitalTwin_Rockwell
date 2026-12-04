@@ -1,0 +1,39 @@
+﻿# Project Olympus | Instructivo de instalación y operación
+
+## 1. Primera corrida en Windows
+1. Instala y activa Rockwell Emulate3D 2026 (edición Ultimate usada por el proyecto). Descomprime todo el ZIP en una carpeta local con permiso de escritura, por ejemplo C:\Olympus. Mantén juntas las carpetas del proyecto.
+2. Cierra otras ventanas de Emulate3D. Desde la carpeta extraída abre **OPEN_OLYMPUS.bat**. El lanzador abre la escena canónica e inyecta el componente térmico y eléctrico incluido. Si Emulate3D se instaló en otra ruta, desde PowerShell ejecuta `powershell -NoProfile -File .\integration\Open-Emulate.ps1 -RuntimeDirectory "C:\Ruta\Emulate3D 2026"`.
+3. En Hierarchy elige **Olympus_Controller**. Antes de Play verifica **Local_Test_Control = true**, **External_Control = false** y **Sim_RunCmd = true**. Presiona **Play**. Para esta modalidad no necesitas Echo, Optix, MATLAB, Ubuntu ni Internet.
+4. Confirma que aumenta el reloj simulado. Selecciona un rack, HVAC o **Facility_PUE_Meter** y revisa sus propiedades. Cambia **Test_Rack1_Load_kW** en los controles locales y observa la potencia y la temperatura. Puedes activar **Test_MainsFailure** y revisar UPS, generador y ATS. Detén o reinicia para cerrar la corrida. Busca las carpetas de la corrida en **output/Corridas**. Ahí se guardan los datos y el Excel con gráficas.
+
+## 2. Control con FactoryTalk Logix Echo
+Instala y licencia Echo y Studio 5000 en los equipos correspondientes. El ACD de referencia está en **integration/Studio5000**. Confirma la revisión, IP Ethernet y ranura del controlador con el responsable de PLC. La configuración del proyecto usa **DataCenter**, **192.168.10.10**, ranura **0**. Consulta los mapas **ECHO_NATIVE_TAG_MAP.csv** y **ECHO_LIVE_TAG_MAP.csv**. En la escena detenida selecciona **Local_Test_Control = false** y **External_Control = true**. En Play confirma que el reloj o una medición llega a Echo y que el mando del HVAC cambia el actuador. El modo externo depende de un mando válido del controlador.
+
+## 3. Telemetría para FactoryTalk Optix
+En la PC anfitriona instala Python de 64 bits y ejecuta en PowerShell desde la carpeta extraída:
+
+```powershell
+$state = Join-Path $env:LOCALAPPDATA 'ProjectOlympus/opcua'
+python -m pip install --target (Join-Path $state 'deps') asyncua==1.1.8
+```
+
+Para conexión entre equipos configura certificados propios del servidor y del cliente Optix. Conserva la clave privada del servidor solo en su PC y autoriza en el servidor el certificado público de cada cliente. Con el certificado público y la clave configurados, inicia el servidor en una ventana de PowerShell:
+
+```powershell
+powershell -NoProfile -File .\integration\Start-OptixOpcUa.ps1 -Address 192.168.10.10 -Certificate C:\OPCUA\server.der -PrivateKey C:\OPCUA\server-private.pem -TrustedClient C:\OPCUA\trusted-optix
+```
+
+Sustituye las rutas de ejemplo. `trusted-optix` es una carpeta con los certificados públicos autorizados. En Optix utiliza **opc.tcp://192.168.10.10:4842/Olympus**, **Sign & Encrypt** y **Basic256Sha256**. Autoriza el certificado público del servidor desde Optix y usa **TagImporter → Online → Refresh**. Hay un NodeSet para importación offline en **integration/Olympus_Optix_NodeSet_Completo.xml**. Con la celda en Play comprueba **TelemetryAvailable** y **SimulationTime_s**. El paquete no contiene claves privadas ni licencias.
+
+## 4. MATLAB, Ubuntu y OpenFOAM
+La corrida local usa el componente de Emulate3D. El flujo CFD opcional usa WSL Ubuntu 24.04, OpenFOAM 14 y MATLAB R2026a. **simulation/OpenFOAM** contiene el caso y **matlab/ProjectOlympus** el modelo y el servidor. Configura el usuario de WSL y la ruta de MATLAB que usa **integration/Start-Olympus.ps1**, y prepara el caso desde la raíz del proyecto en Ubuntu, con el usuario cfduser:
+
+    mkdir -p "$HOME/OpenFOAM/cfduser-14/run"
+    tar -xzf simulation/OpenFOAM/Olympus_CRAC_OpenFOAM14_Base.tar.gz -C "$HOME/OpenFOAM/cfduser-14/run"
+ Ejecuta `powershell -NoProfile -File .\integration\Open-Emulate.ps1 -LiveCFD` al usar ese flujo. Para reproducir el histórico incluido, antes de Play establece Local_Test_Control=false, External_Control=false y Operational_Replay=true. El clima en vivo requiere conectividad y el modelo contempla el uso de datos locales cuando no hay acceso.
+
+## 5. Si algo no abre
+Confirma que Windows puede ejecutar el lanzador y que Emulate3D está instalado y activado. Revisa **%LOCALAPPDATA%\ProjectOlympus\emulate_session.log**. Mantén la escena y la DLL en sus carpetas originales y vuelve a abrir con el BAT. Para diagnosticar comunicaciones confirma primero que la simulación funciona en modo local.
+
+
+Los Excel de ejemplo están en Pruebas_Excel. Las corridas nuevas se guardan por separado en output/Corridas.
