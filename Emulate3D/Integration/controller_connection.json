@@ -1,0 +1,24 @@
+{
+  "status": "LIVE_CLOSED_LOOP_VERIFIED",
+  "verified_at": "2026-11-05T22:11:01.7953989Z",
+  "controller_kind": "FactoryTalk Logix Echo virtual ControlLogix 5580",
+  "controller_name": "DataCenter",
+  "serial": "601fb74b",
+  "firmware": "37.11",
+  "controller_ip": "10.22.232.127",
+  "slot_or_route": "0",
+  "protocol": "EtherNet/IP via local pycomm3 adapter",
+  "studio5000_location": "teammate computer on same Wi-Fi; user reported online RUN",
+  "plc_command_tag": "Program:Prog_Termico.VFD_Cmd",
+  "external_access_and_data_types_verified": true,
+  "network_writes_performed": true,
+  "writes_target": "virtual Echo measurements and operator setpoint only; no PLC routine edits or downloads",
+  "active_model": "Emulate3D reduced thermal plant; HVAC1 and four rack loads",
+  "evidence": "work/echo-live/20261105-220446-719/audit.json",
+  "limits": [
+    "HVAC2 independent control unbound",
+    "UPS/ATS/generator electrical plant unbound",
+    "PLC-side network watchdog absent from received logic",
+    "not a live MATLAB/Ubuntu CFD validation"
+  ]
+}

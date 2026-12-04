@@ -1,0 +1,2994 @@
+<?xml version='1.0' encoding='utf-8'?>
+<UANodeSet xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:uax="http://opcfoundation.org/UA/2008/02/Types.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://opcfoundation.org/UA/2011/03/UANodeSet.xsd">
+  <NamespaceUris>
+    <Uri>urn:olympus:emulate3d:telemetry</Uri>
+  </NamespaceUris>
+  <Aliases>
+    <Alias Alias="Boolean">i=1</Alias>
+    <Alias Alias="Int32">i=6</Alias>
+    <Alias Alias="Double">i=11</Alias>
+    <Alias Alias="String">i=12</Alias>
+    <Alias Alias="DateTime">i=13</Alias>
+    <Alias Alias="Organizes">i=35</Alias>
+    <Alias Alias="HasTypeDefinition">i=40</Alias>
+    <Alias Alias="HasComponent">i=47</Alias>
+  </Aliases>
+  <UAObject NodeId="ns=1;s=Olympus" BrowseName="1:Olympus" ParentNodeId="i=85">
+    <DisplayName>Olympus</DisplayName>
+    <Description>Olympus</Description>
+    <References>
+      <Reference ReferenceType="Organizes" IsForward="false">i=85</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=58</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Mode</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=TelemetryAvailable</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=ThermalValuesValid</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=LastSampleUtc</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Power_IT_Source</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Power_Generator_State</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Power_ATS_Position</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Power_UtilityAvailable</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Power_HVAC_Ready</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Rack1_Door_Open</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Rack2_Door_Open</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Rack3_Door_Open</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Rack4_Door_Open</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=UPS_TI_Backup_Available</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=UPS_Mechanical_Backup_Available</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Power_UPS_SOC_pct</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Power_IT_Served_kW</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=SimulationTime_s</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=External_Return_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=External_Supply_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Inlet_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Outlet_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Supply_m3s</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Inlet_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Outlet_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Supply_m3s</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Inlet_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Outlet_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Supply_m3s</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Inlet_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Outlet_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Supply_m3s</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=External_HVAC1_Running</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=External_HVAC1_Speed_pct</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=External_HVAC1_Flow_m3s</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=External_HVAC2_Running</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=External_HVAC2_Speed_pct</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=External_HVAC2_Flow_m3s</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Weather_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Total_Facility_Power_kW</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=PUE</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=DCiE</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Weather_Humidity_pct</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Envelope_Heat_kW</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Facility_Energy_kWh</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=IT_Energy_kWh</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=UPS_TI_Autonomy_min</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=UPS_Mechanical_SOC_pct</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=UPS_Mechanical_Autonomy_min</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Load_pct</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Load_pct</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Load_pct</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Load_pct</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Servers_Active</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Servers_Active</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Servers_Active</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Servers_Active</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=HVAC1_Inlet_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=HVAC1_Outlet_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=HVAC2_Inlet_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=HVAC2_Outlet_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server01_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server01_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server01_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server02_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server02_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server02_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server03_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server03_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server03_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server04_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server04_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server04_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server05_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server05_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server05_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server06_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server06_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server06_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server07_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server07_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server07_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server08_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server08_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server08_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server09_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server09_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server09_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server10_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server10_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server10_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server11_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server11_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server11_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server12_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server12_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server12_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server13_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server13_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server13_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server14_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server14_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server14_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server15_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server15_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server15_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server16_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server16_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server16_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server17_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server17_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server17_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server18_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server18_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server18_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server19_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server19_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server19_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server20_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server20_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Server20_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server01_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server01_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server01_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server02_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server02_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server02_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server03_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server03_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server03_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server04_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server04_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server04_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server05_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server05_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server05_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server06_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server06_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server06_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server07_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server07_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server07_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server08_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server08_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server08_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server09_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server09_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server09_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server10_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server10_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server10_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server11_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server11_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server11_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server12_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server12_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server12_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server13_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server13_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server13_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server14_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server14_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server14_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server15_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server15_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server15_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server16_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server16_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server16_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server17_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server17_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server17_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server18_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server18_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server18_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server19_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server19_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server19_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server20_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server20_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Server20_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server01_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server01_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server01_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server02_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server02_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server02_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server03_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server03_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server03_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server04_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server04_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server04_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server05_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server05_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server05_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server06_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server06_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server06_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server07_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server07_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server07_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server08_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server08_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server08_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server09_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server09_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server09_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server10_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server10_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server10_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server11_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server11_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server11_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server12_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server12_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server12_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server13_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server13_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server13_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server14_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server14_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server14_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server15_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server15_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server15_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server16_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server16_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server16_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server17_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server17_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server17_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server18_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server18_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server18_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server19_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server19_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server19_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server20_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server20_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Server20_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server01_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server01_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server01_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server02_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server02_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server02_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server03_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server03_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server03_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server04_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server04_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server04_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server05_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server05_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server05_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server06_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server06_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server06_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server07_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server07_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server07_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server08_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server08_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server08_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server09_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server09_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server09_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server10_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server10_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server10_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server11_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server11_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server11_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server12_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server12_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server12_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server13_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server13_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server13_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server14_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server14_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server14_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server15_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server15_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server15_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server16_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server16_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server16_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server17_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server17_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server17_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server18_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server18_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server18_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server19_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server19_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server19_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server20_Temperature_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server20_Power_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Server20_Heat_To_Air_W</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Probe_Front_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Probe_Rear_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R1_Probe_Top_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Probe_Front_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Probe_Rear_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R2_Probe_Top_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Probe_Front_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Probe_Rear_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R3_Probe_Top_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Probe_Front_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Probe_Rear_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=R4_Probe_Top_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=RackRow_Probe_Left_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=RackRow_Probe_Gap_12_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=RackRow_Probe_Gap_23_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=RackRow_Probe_Gap_34_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=RackRow_Probe_Right_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=RackRow_Probe_Above_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=Olympus_Rack_Probes_Valid</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=RackZone_Inlet_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=RackZone_Outlet_C</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=UPS_TI_Load_pct</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=UPS_Mechanical_Load_pct</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=VFD_Status</Reference>
+      <Reference ReferenceType="HasComponent">ns=1;s=VFD_ActualFrequency_Hz</Reference>
+    </References>
+  </UAObject>
+  <UAVariable NodeId="ns=1;s=Mode" BrowseName="1:Mode" ParentNodeId="ns=1;s=Olympus" DataType="String">
+    <DisplayName>Mode</DisplayName>
+    <Description>Mode</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=TelemetryAvailable" BrowseName="1:TelemetryAvailable" ParentNodeId="ns=1;s=Olympus" DataType="Boolean">
+    <DisplayName>TelemetryAvailable</DisplayName>
+    <Description>TelemetryAvailable</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=ThermalValuesValid" BrowseName="1:ThermalValuesValid" ParentNodeId="ns=1;s=Olympus" DataType="Boolean">
+    <DisplayName>ThermalValuesValid</DisplayName>
+    <Description>ThermalValuesValid</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=LastSampleUtc" BrowseName="1:LastSampleUtc" ParentNodeId="ns=1;s=Olympus" DataType="DateTime">
+    <DisplayName>LastSampleUtc</DisplayName>
+    <Description>LastSampleUtc</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Power_IT_Source" BrowseName="1:Power_IT_Source" ParentNodeId="ns=1;s=Olympus" DataType="String">
+    <DisplayName>Power_IT_Source</DisplayName>
+    <Description>Power_IT_Source</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Power_Generator_State" BrowseName="1:Power_Generator_State" ParentNodeId="ns=1;s=Olympus" DataType="String">
+    <DisplayName>Power_Generator_State</DisplayName>
+    <Description>Power_Generator_State</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Power_ATS_Position" BrowseName="1:Power_ATS_Position" ParentNodeId="ns=1;s=Olympus" DataType="String">
+    <DisplayName>Power_ATS_Position</DisplayName>
+    <Description>Power_ATS_Position</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Power_UtilityAvailable" BrowseName="1:Power_UtilityAvailable" ParentNodeId="ns=1;s=Olympus" DataType="Boolean">
+    <DisplayName>Power_UtilityAvailable</DisplayName>
+    <Description>Power_UtilityAvailable</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Power_HVAC_Ready" BrowseName="1:Power_HVAC_Ready" ParentNodeId="ns=1;s=Olympus" DataType="Boolean">
+    <DisplayName>Power_HVAC_Ready</DisplayName>
+    <Description>Power_HVAC_Ready</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Power_UPS_SOC_pct" BrowseName="1:Power_UPS_SOC_pct" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>Power_UPS_SOC_pct</DisplayName>
+    <Description>Power_UPS_SOC_pct</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Power_IT_Served_kW" BrowseName="1:Power_IT_Served_kW" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>Power_IT_Served_kW</DisplayName>
+    <Description>Power_IT_Served_kW</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Power_W" BrowseName="1:R1_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Power_W</DisplayName>
+    <Description>R1_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Power_W" BrowseName="1:R2_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Power_W</DisplayName>
+    <Description>R2_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Power_W" BrowseName="1:R3_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Power_W</DisplayName>
+    <Description>R3_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Power_W" BrowseName="1:R4_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Power_W</DisplayName>
+    <Description>R4_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=SimulationTime_s" BrowseName="1:SimulationTime_s" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>SimulationTime_s</DisplayName>
+    <Description>SimulationTime_s</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=External_Return_C" BrowseName="1:External_Return_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>External_Return_C</DisplayName>
+    <Description>External_Return_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=External_Supply_C" BrowseName="1:External_Supply_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>External_Supply_C</DisplayName>
+    <Description>External_Supply_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Inlet_C" BrowseName="1:R1_Inlet_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Inlet_C</DisplayName>
+    <Description>R1_Inlet_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Outlet_C" BrowseName="1:R1_Outlet_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Outlet_C</DisplayName>
+    <Description>R1_Outlet_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Supply_m3s" BrowseName="1:R1_Supply_m3s" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Supply_m3s</DisplayName>
+    <Description>R1_Supply_m3s</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Inlet_C" BrowseName="1:R2_Inlet_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Inlet_C</DisplayName>
+    <Description>R2_Inlet_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Outlet_C" BrowseName="1:R2_Outlet_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Outlet_C</DisplayName>
+    <Description>R2_Outlet_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Supply_m3s" BrowseName="1:R2_Supply_m3s" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Supply_m3s</DisplayName>
+    <Description>R2_Supply_m3s</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Inlet_C" BrowseName="1:R3_Inlet_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Inlet_C</DisplayName>
+    <Description>R3_Inlet_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Outlet_C" BrowseName="1:R3_Outlet_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Outlet_C</DisplayName>
+    <Description>R3_Outlet_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Supply_m3s" BrowseName="1:R3_Supply_m3s" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Supply_m3s</DisplayName>
+    <Description>R3_Supply_m3s</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Inlet_C" BrowseName="1:R4_Inlet_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Inlet_C</DisplayName>
+    <Description>R4_Inlet_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Outlet_C" BrowseName="1:R4_Outlet_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Outlet_C</DisplayName>
+    <Description>R4_Outlet_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Supply_m3s" BrowseName="1:R4_Supply_m3s" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Supply_m3s</DisplayName>
+    <Description>R4_Supply_m3s</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=External_HVAC1_Running" BrowseName="1:External_HVAC1_Running" ParentNodeId="ns=1;s=Olympus" DataType="Boolean">
+    <DisplayName>External_HVAC1_Running</DisplayName>
+    <Description>External_HVAC1_Running</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=External_HVAC1_Speed_pct" BrowseName="1:External_HVAC1_Speed_pct" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>External_HVAC1_Speed_pct</DisplayName>
+    <Description>External_HVAC1_Speed_pct</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=External_HVAC1_Flow_m3s" BrowseName="1:External_HVAC1_Flow_m3s" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>External_HVAC1_Flow_m3s</DisplayName>
+    <Description>External_HVAC1_Flow_m3s</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=External_HVAC2_Running" BrowseName="1:External_HVAC2_Running" ParentNodeId="ns=1;s=Olympus" DataType="Boolean">
+    <DisplayName>External_HVAC2_Running</DisplayName>
+    <Description>External_HVAC2_Running</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=External_HVAC2_Speed_pct" BrowseName="1:External_HVAC2_Speed_pct" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>External_HVAC2_Speed_pct</DisplayName>
+    <Description>External_HVAC2_Speed_pct</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=External_HVAC2_Flow_m3s" BrowseName="1:External_HVAC2_Flow_m3s" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>External_HVAC2_Flow_m3s</DisplayName>
+    <Description>External_HVAC2_Flow_m3s</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Weather_Temperature_C" BrowseName="1:Weather_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>Weather_Temperature_C</DisplayName>
+    <Description>Weather_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Total_Facility_Power_kW" BrowseName="1:Total_Facility_Power_kW" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>Total_Facility_Power_kW</DisplayName>
+    <Description>Total_Facility_Power_kW</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=PUE" BrowseName="1:PUE" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>PUE</DisplayName>
+    <Description>PUE</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=DCiE" BrowseName="1:DCiE" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>DCiE</DisplayName>
+    <Description>DCiE</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Weather_Humidity_pct" BrowseName="1:Weather_Humidity_pct" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>Weather_Humidity_pct</DisplayName>
+    <Description>Weather_Humidity_pct</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Envelope_Heat_kW" BrowseName="1:Envelope_Heat_kW" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>Envelope_Heat_kW</DisplayName>
+    <Description>Envelope_Heat_kW</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Facility_Energy_kWh" BrowseName="1:Facility_Energy_kWh" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>Facility_Energy_kWh</DisplayName>
+    <Description>Facility_Energy_kWh</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=IT_Energy_kWh" BrowseName="1:IT_Energy_kWh" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>IT_Energy_kWh</DisplayName>
+    <Description>IT_Energy_kWh</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=UPS_TI_Autonomy_min" BrowseName="1:UPS_TI_Autonomy_min" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>UPS_TI_Autonomy_min</DisplayName>
+    <Description>UPS_TI_Autonomy_min</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=UPS_Mechanical_SOC_pct" BrowseName="1:UPS_Mechanical_SOC_pct" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>UPS_Mechanical_SOC_pct</DisplayName>
+    <Description>UPS_Mechanical_SOC_pct</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=UPS_Mechanical_Autonomy_min" BrowseName="1:UPS_Mechanical_Autonomy_min" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>UPS_Mechanical_Autonomy_min</DisplayName>
+    <Description>UPS_Mechanical_Autonomy_min</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Load_pct" BrowseName="1:R1_Load_pct" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Load_pct</DisplayName>
+    <Description>R1_Load_pct</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Load_pct" BrowseName="1:R2_Load_pct" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Load_pct</DisplayName>
+    <Description>R2_Load_pct</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Load_pct" BrowseName="1:R3_Load_pct" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Load_pct</DisplayName>
+    <Description>R3_Load_pct</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Load_pct" BrowseName="1:R4_Load_pct" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Load_pct</DisplayName>
+    <Description>R4_Load_pct</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Servers_Active" BrowseName="1:R1_Servers_Active" ParentNodeId="ns=1;s=Olympus" DataType="Int32">
+    <DisplayName>R1_Servers_Active</DisplayName>
+    <Description>R1_Servers_Active</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Servers_Active" BrowseName="1:R2_Servers_Active" ParentNodeId="ns=1;s=Olympus" DataType="Int32">
+    <DisplayName>R2_Servers_Active</DisplayName>
+    <Description>R2_Servers_Active</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Servers_Active" BrowseName="1:R3_Servers_Active" ParentNodeId="ns=1;s=Olympus" DataType="Int32">
+    <DisplayName>R3_Servers_Active</DisplayName>
+    <Description>R3_Servers_Active</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Servers_Active" BrowseName="1:R4_Servers_Active" ParentNodeId="ns=1;s=Olympus" DataType="Int32">
+    <DisplayName>R4_Servers_Active</DisplayName>
+    <Description>R4_Servers_Active</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=HVAC1_Inlet_C" BrowseName="1:HVAC1_Inlet_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>HVAC1_Inlet_C</DisplayName>
+    <Description>HVAC1_Inlet_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=HVAC1_Outlet_C" BrowseName="1:HVAC1_Outlet_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>HVAC1_Outlet_C</DisplayName>
+    <Description>HVAC1_Outlet_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=HVAC2_Inlet_C" BrowseName="1:HVAC2_Inlet_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>HVAC2_Inlet_C</DisplayName>
+    <Description>HVAC2_Inlet_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=HVAC2_Outlet_C" BrowseName="1:HVAC2_Outlet_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>HVAC2_Outlet_C</DisplayName>
+    <Description>HVAC2_Outlet_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server01_Temperature_C" BrowseName="1:R1_Server01_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server01_Temperature_C</DisplayName>
+    <Description>R1_Server01_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server01_Power_W" BrowseName="1:R1_Server01_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server01_Power_W</DisplayName>
+    <Description>R1_Server01_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server01_Heat_To_Air_W" BrowseName="1:R1_Server01_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server01_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server01_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server02_Temperature_C" BrowseName="1:R1_Server02_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server02_Temperature_C</DisplayName>
+    <Description>R1_Server02_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server02_Power_W" BrowseName="1:R1_Server02_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server02_Power_W</DisplayName>
+    <Description>R1_Server02_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server02_Heat_To_Air_W" BrowseName="1:R1_Server02_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server02_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server02_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server03_Temperature_C" BrowseName="1:R1_Server03_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server03_Temperature_C</DisplayName>
+    <Description>R1_Server03_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server03_Power_W" BrowseName="1:R1_Server03_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server03_Power_W</DisplayName>
+    <Description>R1_Server03_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server03_Heat_To_Air_W" BrowseName="1:R1_Server03_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server03_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server03_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server04_Temperature_C" BrowseName="1:R1_Server04_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server04_Temperature_C</DisplayName>
+    <Description>R1_Server04_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server04_Power_W" BrowseName="1:R1_Server04_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server04_Power_W</DisplayName>
+    <Description>R1_Server04_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server04_Heat_To_Air_W" BrowseName="1:R1_Server04_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server04_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server04_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server05_Temperature_C" BrowseName="1:R1_Server05_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server05_Temperature_C</DisplayName>
+    <Description>R1_Server05_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server05_Power_W" BrowseName="1:R1_Server05_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server05_Power_W</DisplayName>
+    <Description>R1_Server05_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server05_Heat_To_Air_W" BrowseName="1:R1_Server05_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server05_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server05_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server06_Temperature_C" BrowseName="1:R1_Server06_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server06_Temperature_C</DisplayName>
+    <Description>R1_Server06_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server06_Power_W" BrowseName="1:R1_Server06_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server06_Power_W</DisplayName>
+    <Description>R1_Server06_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server06_Heat_To_Air_W" BrowseName="1:R1_Server06_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server06_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server06_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server07_Temperature_C" BrowseName="1:R1_Server07_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server07_Temperature_C</DisplayName>
+    <Description>R1_Server07_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server07_Power_W" BrowseName="1:R1_Server07_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server07_Power_W</DisplayName>
+    <Description>R1_Server07_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server07_Heat_To_Air_W" BrowseName="1:R1_Server07_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server07_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server07_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server08_Temperature_C" BrowseName="1:R1_Server08_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server08_Temperature_C</DisplayName>
+    <Description>R1_Server08_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server08_Power_W" BrowseName="1:R1_Server08_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server08_Power_W</DisplayName>
+    <Description>R1_Server08_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server08_Heat_To_Air_W" BrowseName="1:R1_Server08_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server08_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server08_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server09_Temperature_C" BrowseName="1:R1_Server09_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server09_Temperature_C</DisplayName>
+    <Description>R1_Server09_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server09_Power_W" BrowseName="1:R1_Server09_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server09_Power_W</DisplayName>
+    <Description>R1_Server09_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server09_Heat_To_Air_W" BrowseName="1:R1_Server09_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server09_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server09_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server10_Temperature_C" BrowseName="1:R1_Server10_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server10_Temperature_C</DisplayName>
+    <Description>R1_Server10_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server10_Power_W" BrowseName="1:R1_Server10_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server10_Power_W</DisplayName>
+    <Description>R1_Server10_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server10_Heat_To_Air_W" BrowseName="1:R1_Server10_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server10_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server10_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server11_Temperature_C" BrowseName="1:R1_Server11_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server11_Temperature_C</DisplayName>
+    <Description>R1_Server11_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server11_Power_W" BrowseName="1:R1_Server11_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server11_Power_W</DisplayName>
+    <Description>R1_Server11_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server11_Heat_To_Air_W" BrowseName="1:R1_Server11_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server11_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server11_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server12_Temperature_C" BrowseName="1:R1_Server12_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server12_Temperature_C</DisplayName>
+    <Description>R1_Server12_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server12_Power_W" BrowseName="1:R1_Server12_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server12_Power_W</DisplayName>
+    <Description>R1_Server12_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server12_Heat_To_Air_W" BrowseName="1:R1_Server12_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server12_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server12_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server13_Temperature_C" BrowseName="1:R1_Server13_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server13_Temperature_C</DisplayName>
+    <Description>R1_Server13_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server13_Power_W" BrowseName="1:R1_Server13_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server13_Power_W</DisplayName>
+    <Description>R1_Server13_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server13_Heat_To_Air_W" BrowseName="1:R1_Server13_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server13_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server13_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server14_Temperature_C" BrowseName="1:R1_Server14_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server14_Temperature_C</DisplayName>
+    <Description>R1_Server14_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server14_Power_W" BrowseName="1:R1_Server14_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server14_Power_W</DisplayName>
+    <Description>R1_Server14_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server14_Heat_To_Air_W" BrowseName="1:R1_Server14_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server14_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server14_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server15_Temperature_C" BrowseName="1:R1_Server15_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server15_Temperature_C</DisplayName>
+    <Description>R1_Server15_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server15_Power_W" BrowseName="1:R1_Server15_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server15_Power_W</DisplayName>
+    <Description>R1_Server15_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server15_Heat_To_Air_W" BrowseName="1:R1_Server15_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server15_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server15_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server16_Temperature_C" BrowseName="1:R1_Server16_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server16_Temperature_C</DisplayName>
+    <Description>R1_Server16_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server16_Power_W" BrowseName="1:R1_Server16_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server16_Power_W</DisplayName>
+    <Description>R1_Server16_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server16_Heat_To_Air_W" BrowseName="1:R1_Server16_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server16_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server16_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server17_Temperature_C" BrowseName="1:R1_Server17_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server17_Temperature_C</DisplayName>
+    <Description>R1_Server17_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server17_Power_W" BrowseName="1:R1_Server17_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server17_Power_W</DisplayName>
+    <Description>R1_Server17_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server17_Heat_To_Air_W" BrowseName="1:R1_Server17_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server17_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server17_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server18_Temperature_C" BrowseName="1:R1_Server18_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server18_Temperature_C</DisplayName>
+    <Description>R1_Server18_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server18_Power_W" BrowseName="1:R1_Server18_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server18_Power_W</DisplayName>
+    <Description>R1_Server18_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server18_Heat_To_Air_W" BrowseName="1:R1_Server18_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server18_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server18_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server19_Temperature_C" BrowseName="1:R1_Server19_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server19_Temperature_C</DisplayName>
+    <Description>R1_Server19_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server19_Power_W" BrowseName="1:R1_Server19_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server19_Power_W</DisplayName>
+    <Description>R1_Server19_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server19_Heat_To_Air_W" BrowseName="1:R1_Server19_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server19_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server19_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server20_Temperature_C" BrowseName="1:R1_Server20_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server20_Temperature_C</DisplayName>
+    <Description>R1_Server20_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server20_Power_W" BrowseName="1:R1_Server20_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server20_Power_W</DisplayName>
+    <Description>R1_Server20_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Server20_Heat_To_Air_W" BrowseName="1:R1_Server20_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Server20_Heat_To_Air_W</DisplayName>
+    <Description>R1_Server20_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server01_Temperature_C" BrowseName="1:R2_Server01_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server01_Temperature_C</DisplayName>
+    <Description>R2_Server01_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server01_Power_W" BrowseName="1:R2_Server01_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server01_Power_W</DisplayName>
+    <Description>R2_Server01_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server01_Heat_To_Air_W" BrowseName="1:R2_Server01_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server01_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server01_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server02_Temperature_C" BrowseName="1:R2_Server02_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server02_Temperature_C</DisplayName>
+    <Description>R2_Server02_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server02_Power_W" BrowseName="1:R2_Server02_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server02_Power_W</DisplayName>
+    <Description>R2_Server02_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server02_Heat_To_Air_W" BrowseName="1:R2_Server02_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server02_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server02_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server03_Temperature_C" BrowseName="1:R2_Server03_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server03_Temperature_C</DisplayName>
+    <Description>R2_Server03_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server03_Power_W" BrowseName="1:R2_Server03_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server03_Power_W</DisplayName>
+    <Description>R2_Server03_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server03_Heat_To_Air_W" BrowseName="1:R2_Server03_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server03_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server03_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server04_Temperature_C" BrowseName="1:R2_Server04_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server04_Temperature_C</DisplayName>
+    <Description>R2_Server04_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server04_Power_W" BrowseName="1:R2_Server04_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server04_Power_W</DisplayName>
+    <Description>R2_Server04_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server04_Heat_To_Air_W" BrowseName="1:R2_Server04_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server04_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server04_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server05_Temperature_C" BrowseName="1:R2_Server05_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server05_Temperature_C</DisplayName>
+    <Description>R2_Server05_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server05_Power_W" BrowseName="1:R2_Server05_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server05_Power_W</DisplayName>
+    <Description>R2_Server05_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server05_Heat_To_Air_W" BrowseName="1:R2_Server05_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server05_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server05_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server06_Temperature_C" BrowseName="1:R2_Server06_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server06_Temperature_C</DisplayName>
+    <Description>R2_Server06_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server06_Power_W" BrowseName="1:R2_Server06_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server06_Power_W</DisplayName>
+    <Description>R2_Server06_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server06_Heat_To_Air_W" BrowseName="1:R2_Server06_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server06_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server06_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server07_Temperature_C" BrowseName="1:R2_Server07_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server07_Temperature_C</DisplayName>
+    <Description>R2_Server07_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server07_Power_W" BrowseName="1:R2_Server07_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server07_Power_W</DisplayName>
+    <Description>R2_Server07_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server07_Heat_To_Air_W" BrowseName="1:R2_Server07_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server07_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server07_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server08_Temperature_C" BrowseName="1:R2_Server08_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server08_Temperature_C</DisplayName>
+    <Description>R2_Server08_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server08_Power_W" BrowseName="1:R2_Server08_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server08_Power_W</DisplayName>
+    <Description>R2_Server08_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server08_Heat_To_Air_W" BrowseName="1:R2_Server08_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server08_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server08_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server09_Temperature_C" BrowseName="1:R2_Server09_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server09_Temperature_C</DisplayName>
+    <Description>R2_Server09_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server09_Power_W" BrowseName="1:R2_Server09_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server09_Power_W</DisplayName>
+    <Description>R2_Server09_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server09_Heat_To_Air_W" BrowseName="1:R2_Server09_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server09_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server09_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server10_Temperature_C" BrowseName="1:R2_Server10_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server10_Temperature_C</DisplayName>
+    <Description>R2_Server10_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server10_Power_W" BrowseName="1:R2_Server10_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server10_Power_W</DisplayName>
+    <Description>R2_Server10_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server10_Heat_To_Air_W" BrowseName="1:R2_Server10_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server10_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server10_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server11_Temperature_C" BrowseName="1:R2_Server11_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server11_Temperature_C</DisplayName>
+    <Description>R2_Server11_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server11_Power_W" BrowseName="1:R2_Server11_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server11_Power_W</DisplayName>
+    <Description>R2_Server11_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server11_Heat_To_Air_W" BrowseName="1:R2_Server11_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server11_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server11_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server12_Temperature_C" BrowseName="1:R2_Server12_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server12_Temperature_C</DisplayName>
+    <Description>R2_Server12_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server12_Power_W" BrowseName="1:R2_Server12_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server12_Power_W</DisplayName>
+    <Description>R2_Server12_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server12_Heat_To_Air_W" BrowseName="1:R2_Server12_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server12_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server12_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server13_Temperature_C" BrowseName="1:R2_Server13_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server13_Temperature_C</DisplayName>
+    <Description>R2_Server13_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server13_Power_W" BrowseName="1:R2_Server13_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server13_Power_W</DisplayName>
+    <Description>R2_Server13_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server13_Heat_To_Air_W" BrowseName="1:R2_Server13_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server13_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server13_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server14_Temperature_C" BrowseName="1:R2_Server14_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server14_Temperature_C</DisplayName>
+    <Description>R2_Server14_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server14_Power_W" BrowseName="1:R2_Server14_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server14_Power_W</DisplayName>
+    <Description>R2_Server14_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server14_Heat_To_Air_W" BrowseName="1:R2_Server14_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server14_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server14_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server15_Temperature_C" BrowseName="1:R2_Server15_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server15_Temperature_C</DisplayName>
+    <Description>R2_Server15_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server15_Power_W" BrowseName="1:R2_Server15_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server15_Power_W</DisplayName>
+    <Description>R2_Server15_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server15_Heat_To_Air_W" BrowseName="1:R2_Server15_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server15_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server15_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server16_Temperature_C" BrowseName="1:R2_Server16_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server16_Temperature_C</DisplayName>
+    <Description>R2_Server16_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server16_Power_W" BrowseName="1:R2_Server16_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server16_Power_W</DisplayName>
+    <Description>R2_Server16_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server16_Heat_To_Air_W" BrowseName="1:R2_Server16_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server16_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server16_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server17_Temperature_C" BrowseName="1:R2_Server17_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server17_Temperature_C</DisplayName>
+    <Description>R2_Server17_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server17_Power_W" BrowseName="1:R2_Server17_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server17_Power_W</DisplayName>
+    <Description>R2_Server17_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server17_Heat_To_Air_W" BrowseName="1:R2_Server17_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server17_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server17_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server18_Temperature_C" BrowseName="1:R2_Server18_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server18_Temperature_C</DisplayName>
+    <Description>R2_Server18_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server18_Power_W" BrowseName="1:R2_Server18_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server18_Power_W</DisplayName>
+    <Description>R2_Server18_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server18_Heat_To_Air_W" BrowseName="1:R2_Server18_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server18_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server18_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server19_Temperature_C" BrowseName="1:R2_Server19_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server19_Temperature_C</DisplayName>
+    <Description>R2_Server19_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server19_Power_W" BrowseName="1:R2_Server19_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server19_Power_W</DisplayName>
+    <Description>R2_Server19_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server19_Heat_To_Air_W" BrowseName="1:R2_Server19_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server19_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server19_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server20_Temperature_C" BrowseName="1:R2_Server20_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server20_Temperature_C</DisplayName>
+    <Description>R2_Server20_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server20_Power_W" BrowseName="1:R2_Server20_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server20_Power_W</DisplayName>
+    <Description>R2_Server20_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Server20_Heat_To_Air_W" BrowseName="1:R2_Server20_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Server20_Heat_To_Air_W</DisplayName>
+    <Description>R2_Server20_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server01_Temperature_C" BrowseName="1:R3_Server01_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server01_Temperature_C</DisplayName>
+    <Description>R3_Server01_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server01_Power_W" BrowseName="1:R3_Server01_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server01_Power_W</DisplayName>
+    <Description>R3_Server01_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server01_Heat_To_Air_W" BrowseName="1:R3_Server01_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server01_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server01_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server02_Temperature_C" BrowseName="1:R3_Server02_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server02_Temperature_C</DisplayName>
+    <Description>R3_Server02_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server02_Power_W" BrowseName="1:R3_Server02_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server02_Power_W</DisplayName>
+    <Description>R3_Server02_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server02_Heat_To_Air_W" BrowseName="1:R3_Server02_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server02_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server02_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server03_Temperature_C" BrowseName="1:R3_Server03_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server03_Temperature_C</DisplayName>
+    <Description>R3_Server03_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server03_Power_W" BrowseName="1:R3_Server03_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server03_Power_W</DisplayName>
+    <Description>R3_Server03_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server03_Heat_To_Air_W" BrowseName="1:R3_Server03_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server03_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server03_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server04_Temperature_C" BrowseName="1:R3_Server04_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server04_Temperature_C</DisplayName>
+    <Description>R3_Server04_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server04_Power_W" BrowseName="1:R3_Server04_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server04_Power_W</DisplayName>
+    <Description>R3_Server04_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server04_Heat_To_Air_W" BrowseName="1:R3_Server04_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server04_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server04_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server05_Temperature_C" BrowseName="1:R3_Server05_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server05_Temperature_C</DisplayName>
+    <Description>R3_Server05_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server05_Power_W" BrowseName="1:R3_Server05_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server05_Power_W</DisplayName>
+    <Description>R3_Server05_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server05_Heat_To_Air_W" BrowseName="1:R3_Server05_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server05_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server05_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server06_Temperature_C" BrowseName="1:R3_Server06_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server06_Temperature_C</DisplayName>
+    <Description>R3_Server06_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server06_Power_W" BrowseName="1:R3_Server06_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server06_Power_W</DisplayName>
+    <Description>R3_Server06_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server06_Heat_To_Air_W" BrowseName="1:R3_Server06_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server06_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server06_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server07_Temperature_C" BrowseName="1:R3_Server07_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server07_Temperature_C</DisplayName>
+    <Description>R3_Server07_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server07_Power_W" BrowseName="1:R3_Server07_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server07_Power_W</DisplayName>
+    <Description>R3_Server07_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server07_Heat_To_Air_W" BrowseName="1:R3_Server07_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server07_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server07_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server08_Temperature_C" BrowseName="1:R3_Server08_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server08_Temperature_C</DisplayName>
+    <Description>R3_Server08_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server08_Power_W" BrowseName="1:R3_Server08_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server08_Power_W</DisplayName>
+    <Description>R3_Server08_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server08_Heat_To_Air_W" BrowseName="1:R3_Server08_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server08_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server08_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server09_Temperature_C" BrowseName="1:R3_Server09_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server09_Temperature_C</DisplayName>
+    <Description>R3_Server09_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server09_Power_W" BrowseName="1:R3_Server09_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server09_Power_W</DisplayName>
+    <Description>R3_Server09_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server09_Heat_To_Air_W" BrowseName="1:R3_Server09_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server09_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server09_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server10_Temperature_C" BrowseName="1:R3_Server10_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server10_Temperature_C</DisplayName>
+    <Description>R3_Server10_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server10_Power_W" BrowseName="1:R3_Server10_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server10_Power_W</DisplayName>
+    <Description>R3_Server10_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server10_Heat_To_Air_W" BrowseName="1:R3_Server10_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server10_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server10_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server11_Temperature_C" BrowseName="1:R3_Server11_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server11_Temperature_C</DisplayName>
+    <Description>R3_Server11_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server11_Power_W" BrowseName="1:R3_Server11_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server11_Power_W</DisplayName>
+    <Description>R3_Server11_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server11_Heat_To_Air_W" BrowseName="1:R3_Server11_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server11_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server11_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server12_Temperature_C" BrowseName="1:R3_Server12_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server12_Temperature_C</DisplayName>
+    <Description>R3_Server12_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server12_Power_W" BrowseName="1:R3_Server12_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server12_Power_W</DisplayName>
+    <Description>R3_Server12_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server12_Heat_To_Air_W" BrowseName="1:R3_Server12_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server12_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server12_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server13_Temperature_C" BrowseName="1:R3_Server13_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server13_Temperature_C</DisplayName>
+    <Description>R3_Server13_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server13_Power_W" BrowseName="1:R3_Server13_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server13_Power_W</DisplayName>
+    <Description>R3_Server13_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server13_Heat_To_Air_W" BrowseName="1:R3_Server13_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server13_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server13_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server14_Temperature_C" BrowseName="1:R3_Server14_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server14_Temperature_C</DisplayName>
+    <Description>R3_Server14_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server14_Power_W" BrowseName="1:R3_Server14_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server14_Power_W</DisplayName>
+    <Description>R3_Server14_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server14_Heat_To_Air_W" BrowseName="1:R3_Server14_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server14_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server14_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server15_Temperature_C" BrowseName="1:R3_Server15_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server15_Temperature_C</DisplayName>
+    <Description>R3_Server15_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server15_Power_W" BrowseName="1:R3_Server15_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server15_Power_W</DisplayName>
+    <Description>R3_Server15_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server15_Heat_To_Air_W" BrowseName="1:R3_Server15_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server15_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server15_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server16_Temperature_C" BrowseName="1:R3_Server16_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server16_Temperature_C</DisplayName>
+    <Description>R3_Server16_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server16_Power_W" BrowseName="1:R3_Server16_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server16_Power_W</DisplayName>
+    <Description>R3_Server16_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server16_Heat_To_Air_W" BrowseName="1:R3_Server16_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server16_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server16_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server17_Temperature_C" BrowseName="1:R3_Server17_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server17_Temperature_C</DisplayName>
+    <Description>R3_Server17_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server17_Power_W" BrowseName="1:R3_Server17_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server17_Power_W</DisplayName>
+    <Description>R3_Server17_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server17_Heat_To_Air_W" BrowseName="1:R3_Server17_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server17_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server17_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server18_Temperature_C" BrowseName="1:R3_Server18_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server18_Temperature_C</DisplayName>
+    <Description>R3_Server18_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server18_Power_W" BrowseName="1:R3_Server18_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server18_Power_W</DisplayName>
+    <Description>R3_Server18_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server18_Heat_To_Air_W" BrowseName="1:R3_Server18_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server18_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server18_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server19_Temperature_C" BrowseName="1:R3_Server19_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server19_Temperature_C</DisplayName>
+    <Description>R3_Server19_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server19_Power_W" BrowseName="1:R3_Server19_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server19_Power_W</DisplayName>
+    <Description>R3_Server19_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server19_Heat_To_Air_W" BrowseName="1:R3_Server19_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server19_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server19_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server20_Temperature_C" BrowseName="1:R3_Server20_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server20_Temperature_C</DisplayName>
+    <Description>R3_Server20_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server20_Power_W" BrowseName="1:R3_Server20_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server20_Power_W</DisplayName>
+    <Description>R3_Server20_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Server20_Heat_To_Air_W" BrowseName="1:R3_Server20_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Server20_Heat_To_Air_W</DisplayName>
+    <Description>R3_Server20_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server01_Temperature_C" BrowseName="1:R4_Server01_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server01_Temperature_C</DisplayName>
+    <Description>R4_Server01_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server01_Power_W" BrowseName="1:R4_Server01_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server01_Power_W</DisplayName>
+    <Description>R4_Server01_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server01_Heat_To_Air_W" BrowseName="1:R4_Server01_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server01_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server01_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server02_Temperature_C" BrowseName="1:R4_Server02_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server02_Temperature_C</DisplayName>
+    <Description>R4_Server02_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server02_Power_W" BrowseName="1:R4_Server02_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server02_Power_W</DisplayName>
+    <Description>R4_Server02_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server02_Heat_To_Air_W" BrowseName="1:R4_Server02_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server02_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server02_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server03_Temperature_C" BrowseName="1:R4_Server03_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server03_Temperature_C</DisplayName>
+    <Description>R4_Server03_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server03_Power_W" BrowseName="1:R4_Server03_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server03_Power_W</DisplayName>
+    <Description>R4_Server03_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server03_Heat_To_Air_W" BrowseName="1:R4_Server03_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server03_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server03_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server04_Temperature_C" BrowseName="1:R4_Server04_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server04_Temperature_C</DisplayName>
+    <Description>R4_Server04_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server04_Power_W" BrowseName="1:R4_Server04_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server04_Power_W</DisplayName>
+    <Description>R4_Server04_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server04_Heat_To_Air_W" BrowseName="1:R4_Server04_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server04_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server04_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server05_Temperature_C" BrowseName="1:R4_Server05_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server05_Temperature_C</DisplayName>
+    <Description>R4_Server05_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server05_Power_W" BrowseName="1:R4_Server05_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server05_Power_W</DisplayName>
+    <Description>R4_Server05_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server05_Heat_To_Air_W" BrowseName="1:R4_Server05_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server05_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server05_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server06_Temperature_C" BrowseName="1:R4_Server06_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server06_Temperature_C</DisplayName>
+    <Description>R4_Server06_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server06_Power_W" BrowseName="1:R4_Server06_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server06_Power_W</DisplayName>
+    <Description>R4_Server06_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server06_Heat_To_Air_W" BrowseName="1:R4_Server06_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server06_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server06_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server07_Temperature_C" BrowseName="1:R4_Server07_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server07_Temperature_C</DisplayName>
+    <Description>R4_Server07_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server07_Power_W" BrowseName="1:R4_Server07_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server07_Power_W</DisplayName>
+    <Description>R4_Server07_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server07_Heat_To_Air_W" BrowseName="1:R4_Server07_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server07_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server07_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server08_Temperature_C" BrowseName="1:R4_Server08_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server08_Temperature_C</DisplayName>
+    <Description>R4_Server08_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server08_Power_W" BrowseName="1:R4_Server08_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server08_Power_W</DisplayName>
+    <Description>R4_Server08_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server08_Heat_To_Air_W" BrowseName="1:R4_Server08_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server08_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server08_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server09_Temperature_C" BrowseName="1:R4_Server09_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server09_Temperature_C</DisplayName>
+    <Description>R4_Server09_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server09_Power_W" BrowseName="1:R4_Server09_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server09_Power_W</DisplayName>
+    <Description>R4_Server09_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server09_Heat_To_Air_W" BrowseName="1:R4_Server09_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server09_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server09_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server10_Temperature_C" BrowseName="1:R4_Server10_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server10_Temperature_C</DisplayName>
+    <Description>R4_Server10_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server10_Power_W" BrowseName="1:R4_Server10_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server10_Power_W</DisplayName>
+    <Description>R4_Server10_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server10_Heat_To_Air_W" BrowseName="1:R4_Server10_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server10_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server10_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server11_Temperature_C" BrowseName="1:R4_Server11_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server11_Temperature_C</DisplayName>
+    <Description>R4_Server11_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server11_Power_W" BrowseName="1:R4_Server11_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server11_Power_W</DisplayName>
+    <Description>R4_Server11_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server11_Heat_To_Air_W" BrowseName="1:R4_Server11_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server11_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server11_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server12_Temperature_C" BrowseName="1:R4_Server12_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server12_Temperature_C</DisplayName>
+    <Description>R4_Server12_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server12_Power_W" BrowseName="1:R4_Server12_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server12_Power_W</DisplayName>
+    <Description>R4_Server12_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server12_Heat_To_Air_W" BrowseName="1:R4_Server12_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server12_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server12_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server13_Temperature_C" BrowseName="1:R4_Server13_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server13_Temperature_C</DisplayName>
+    <Description>R4_Server13_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server13_Power_W" BrowseName="1:R4_Server13_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server13_Power_W</DisplayName>
+    <Description>R4_Server13_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server13_Heat_To_Air_W" BrowseName="1:R4_Server13_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server13_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server13_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server14_Temperature_C" BrowseName="1:R4_Server14_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server14_Temperature_C</DisplayName>
+    <Description>R4_Server14_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server14_Power_W" BrowseName="1:R4_Server14_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server14_Power_W</DisplayName>
+    <Description>R4_Server14_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server14_Heat_To_Air_W" BrowseName="1:R4_Server14_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server14_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server14_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server15_Temperature_C" BrowseName="1:R4_Server15_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server15_Temperature_C</DisplayName>
+    <Description>R4_Server15_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server15_Power_W" BrowseName="1:R4_Server15_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server15_Power_W</DisplayName>
+    <Description>R4_Server15_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server15_Heat_To_Air_W" BrowseName="1:R4_Server15_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server15_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server15_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server16_Temperature_C" BrowseName="1:R4_Server16_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server16_Temperature_C</DisplayName>
+    <Description>R4_Server16_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server16_Power_W" BrowseName="1:R4_Server16_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server16_Power_W</DisplayName>
+    <Description>R4_Server16_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server16_Heat_To_Air_W" BrowseName="1:R4_Server16_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server16_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server16_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server17_Temperature_C" BrowseName="1:R4_Server17_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server17_Temperature_C</DisplayName>
+    <Description>R4_Server17_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server17_Power_W" BrowseName="1:R4_Server17_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server17_Power_W</DisplayName>
+    <Description>R4_Server17_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server17_Heat_To_Air_W" BrowseName="1:R4_Server17_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server17_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server17_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server18_Temperature_C" BrowseName="1:R4_Server18_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server18_Temperature_C</DisplayName>
+    <Description>R4_Server18_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server18_Power_W" BrowseName="1:R4_Server18_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server18_Power_W</DisplayName>
+    <Description>R4_Server18_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server18_Heat_To_Air_W" BrowseName="1:R4_Server18_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server18_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server18_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server19_Temperature_C" BrowseName="1:R4_Server19_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server19_Temperature_C</DisplayName>
+    <Description>R4_Server19_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server19_Power_W" BrowseName="1:R4_Server19_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server19_Power_W</DisplayName>
+    <Description>R4_Server19_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server19_Heat_To_Air_W" BrowseName="1:R4_Server19_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server19_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server19_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server20_Temperature_C" BrowseName="1:R4_Server20_Temperature_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server20_Temperature_C</DisplayName>
+    <Description>R4_Server20_Temperature_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server20_Power_W" BrowseName="1:R4_Server20_Power_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server20_Power_W</DisplayName>
+    <Description>R4_Server20_Power_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Server20_Heat_To_Air_W" BrowseName="1:R4_Server20_Heat_To_Air_W" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Server20_Heat_To_Air_W</DisplayName>
+    <Description>R4_Server20_Heat_To_Air_W</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Probe_Front_C" BrowseName="1:R1_Probe_Front_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Probe_Front_C</DisplayName>
+    <Description>R1_Probe_Front_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Probe_Rear_C" BrowseName="1:R1_Probe_Rear_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Probe_Rear_C</DisplayName>
+    <Description>R1_Probe_Rear_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R1_Probe_Top_C" BrowseName="1:R1_Probe_Top_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R1_Probe_Top_C</DisplayName>
+    <Description>R1_Probe_Top_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Probe_Front_C" BrowseName="1:R2_Probe_Front_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Probe_Front_C</DisplayName>
+    <Description>R2_Probe_Front_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Probe_Rear_C" BrowseName="1:R2_Probe_Rear_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Probe_Rear_C</DisplayName>
+    <Description>R2_Probe_Rear_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R2_Probe_Top_C" BrowseName="1:R2_Probe_Top_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R2_Probe_Top_C</DisplayName>
+    <Description>R2_Probe_Top_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Probe_Front_C" BrowseName="1:R3_Probe_Front_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Probe_Front_C</DisplayName>
+    <Description>R3_Probe_Front_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Probe_Rear_C" BrowseName="1:R3_Probe_Rear_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Probe_Rear_C</DisplayName>
+    <Description>R3_Probe_Rear_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R3_Probe_Top_C" BrowseName="1:R3_Probe_Top_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R3_Probe_Top_C</DisplayName>
+    <Description>R3_Probe_Top_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Probe_Front_C" BrowseName="1:R4_Probe_Front_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Probe_Front_C</DisplayName>
+    <Description>R4_Probe_Front_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Probe_Rear_C" BrowseName="1:R4_Probe_Rear_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Probe_Rear_C</DisplayName>
+    <Description>R4_Probe_Rear_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=R4_Probe_Top_C" BrowseName="1:R4_Probe_Top_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>R4_Probe_Top_C</DisplayName>
+    <Description>R4_Probe_Top_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=RackRow_Probe_Left_C" BrowseName="1:RackRow_Probe_Left_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>RackRow_Probe_Left_C</DisplayName>
+    <Description>RackRow_Probe_Left_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=RackRow_Probe_Gap_12_C" BrowseName="1:RackRow_Probe_Gap_12_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>RackRow_Probe_Gap_12_C</DisplayName>
+    <Description>RackRow_Probe_Gap_12_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=RackRow_Probe_Gap_23_C" BrowseName="1:RackRow_Probe_Gap_23_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>RackRow_Probe_Gap_23_C</DisplayName>
+    <Description>RackRow_Probe_Gap_23_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=RackRow_Probe_Gap_34_C" BrowseName="1:RackRow_Probe_Gap_34_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>RackRow_Probe_Gap_34_C</DisplayName>
+    <Description>RackRow_Probe_Gap_34_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=RackRow_Probe_Right_C" BrowseName="1:RackRow_Probe_Right_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>RackRow_Probe_Right_C</DisplayName>
+    <Description>RackRow_Probe_Right_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=RackRow_Probe_Above_C" BrowseName="1:RackRow_Probe_Above_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>RackRow_Probe_Above_C</DisplayName>
+    <Description>RackRow_Probe_Above_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Olympus_Rack_Probes_Valid" BrowseName="1:Olympus_Rack_Probes_Valid" ParentNodeId="ns=1;s=Olympus" DataType="Boolean">
+    <DisplayName>Olympus_Rack_Probes_Valid</DisplayName>
+    <Description>Olympus_Rack_Probes_Valid</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=RackZone_Inlet_C" BrowseName="1:RackZone_Inlet_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>RackZone_Inlet_C</DisplayName>
+    <Description>RackZone_Inlet_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=RackZone_Outlet_C" BrowseName="1:RackZone_Outlet_C" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>RackZone_Outlet_C</DisplayName>
+    <Description>RackZone_Outlet_C</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=UPS_TI_Load_pct" BrowseName="1:UPS_TI_Load_pct" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>UPS_TI_Load_pct</DisplayName>
+    <Description>UPS_TI_Load_pct</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=UPS_Mechanical_Load_pct" BrowseName="1:UPS_Mechanical_Load_pct" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>UPS_Mechanical_Load_pct</DisplayName>
+    <Description>UPS_Mechanical_Load_pct</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=VFD_Status" BrowseName="1:VFD_Status" ParentNodeId="ns=1;s=Olympus" DataType="String">
+    <DisplayName>VFD_Status</DisplayName>
+    <Description>VFD_Status</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=VFD_ActualFrequency_Hz" BrowseName="1:VFD_ActualFrequency_Hz" ParentNodeId="ns=1;s=Olympus" DataType="Double">
+    <DisplayName>VFD_ActualFrequency_Hz</DisplayName>
+    <Description>VFD_ActualFrequency_Hz</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Rack1_Door_Open" BrowseName="1:Rack1_Door_Open" ParentNodeId="ns=1;s=Olympus" DataType="Boolean" AccessLevel="1" UserAccessLevel="1">
+    <DisplayName>Rack1_Door_Open</DisplayName>
+    <Description>Rack1_Door_Open</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Rack2_Door_Open" BrowseName="1:Rack2_Door_Open" ParentNodeId="ns=1;s=Olympus" DataType="Boolean" AccessLevel="1" UserAccessLevel="1">
+    <DisplayName>Rack2_Door_Open</DisplayName>
+    <Description>Rack2_Door_Open</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Rack3_Door_Open" BrowseName="1:Rack3_Door_Open" ParentNodeId="ns=1;s=Olympus" DataType="Boolean" AccessLevel="1" UserAccessLevel="1">
+    <DisplayName>Rack3_Door_Open</DisplayName>
+    <Description>Rack3_Door_Open</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=Rack4_Door_Open" BrowseName="1:Rack4_Door_Open" ParentNodeId="ns=1;s=Olympus" DataType="Boolean" AccessLevel="1" UserAccessLevel="1">
+    <DisplayName>Rack4_Door_Open</DisplayName>
+    <Description>Rack4_Door_Open</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=UPS_TI_Backup_Available" BrowseName="1:UPS_TI_Backup_Available" ParentNodeId="ns=1;s=Olympus" DataType="Boolean" AccessLevel="1" UserAccessLevel="1">
+    <DisplayName>UPS_TI_Backup_Available</DisplayName>
+    <Description>UPS_TI_Backup_Available</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+  <UAVariable NodeId="ns=1;s=UPS_Mechanical_Backup_Available" BrowseName="1:UPS_Mechanical_Backup_Available" ParentNodeId="ns=1;s=Olympus" DataType="Boolean" AccessLevel="1" UserAccessLevel="1">
+    <DisplayName>UPS_Mechanical_Backup_Available</DisplayName>
+    <Description>UPS_Mechanical_Backup_Available</Description>
+    <References>
+      <Reference ReferenceType="HasComponent" IsForward="false">ns=1;s=Olympus</Reference>
+      <Reference ReferenceType="HasTypeDefinition">i=63</Reference>
+    </References>
+  </UAVariable>
+</UANodeSet>

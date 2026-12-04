@@ -1,0 +1,25 @@
+﻿ID,Alarma,Tag_PLC_catalogo,Fuente_catalogo,Umbral_catalogo,Propiedad_Emulate,Cobertura_y_limite
+T-01,Temperatura alta crítica,T_Alta_Crit,Temp_PV / ALMA_01.HHInAlarm,> 22.3 °C,Temp_PV,"Disponible: temperatura del pasillo frio, degC; ALMA queda en PLC"
+T-02,Temperatura alta,T_Alta,Temp_PV / ALMA_01.HInAlarm,> 22.2 °C,Temp_PV,"Disponible: temperatura del pasillo frio, degC; ALMA queda en PLC"
+T-03,Temperatura baja,T_Baja,Temp_PV / ALMA_01.LInAlarm,< 21.8 °C,Temp_PV,"Disponible: temperatura del pasillo frio, degC; ALMA queda en PLC"
+T-04,Temperatura baja crítica,T_Baja_Crit,Temp_PV / ALMA_01.LLInAlarm,< 21.7 °C,Temp_PV,"Disponible: temperatura del pasillo frio, degC; ALMA queda en PLC"
+H-01,Humedad alta crítica,H_Alta_Crit,Humidity_PV / ALMA_02.HHInAlarm,> 50 %RH,Humidity_PV,Disponible: RH sintetica a presion de vapor constante; sin humidificador
+H-02,Humedad alta,H_Alta,Humidity_PV / ALMA_02.HInAlarm,> 45 %RH,Humidity_PV,Disponible: RH sintetica a presion de vapor constante; sin humidificador
+H-03,Humedad baja,H_Baja,Humidity_PV / ALMA_02.LInAlarm,< 30 %RH,Humidity_PV,Disponible: RH sintetica a presion de vapor constante; sin humidificador
+H-04,Humedad baja crítica,H_Baja_Crit,Humidity_PV / ALMA_02.LLInAlarm,< 20 %RH,Humidity_PV,Disponible: RH sintetica a presion de vapor constante; sin humidificador
+S-01,Falla del sensor de temperatura,Alerta_FallaST,Fala_SensorTemp / ALMD_01.InAlarm,Fala_SensorTemp = 1,Fala_SensorTemp,Disponible: fallo inyectable; calidad de enlace requiere watchdog del PLC
+S-02,Falla del sensor de humedad,Alerta_FallaSH,Fala_SensorHum / ALMD_02.InAlarm,Fala_SensorHum = 1,Fala_SensorHum,Disponible: fallo inyectable; calidad de enlace requiere watchdog del PLC
+VFD-01,Falla del variador PowerFlex,,Bit de falla/estado del PowerFlex 755TS,Bit de falla = 1,External_HVAC1_Fault / External_HVAC2_Fault,Solo fallo de actuador simulado; NO diagnostico PowerFlex
+VFD-02,Pérdida de comunicación con PowerFlex,,Estado de conexión del módulo/dispositivo,Conexión del PowerFlex en falla,External_LinkTimeout / External_Heartbeat,Solo enlace simulador; NO estado de modulo PowerFlex
+VFD-03,Ventilador no arranca,,Orden de marcha + feedback de marcha,Orden activa y feedback inactivo,External_HVAC1_Run / External_HVAC1_Running (y HVAC2),Disponible en simulacion; retardo lo define equipo PLC
+VFD-04,Desviación de velocidad del ventilador,,Frecuencia solicitada vs frecuencia real,Diferencia mayor a tolerancia definida,External_HVAC1_PWM / External_HVAC1_Speed_pct (y HVAC2),Solo porcentaje; conversion a Hz sin confirmar
+CRAC-01,Falla general del HVAC,,Estado de alarma/falla de iCOM,Estado de falla de unidad = 1,External_HVAC1_Fault / External_HVAC2_Fault,Fallo simulado; no codigos iCOM ni modelo DS070A validado
+CRAC-02,Pérdida de comunicación con el sistema HVAC,,Estado de comunicación con iCOM,Comunicación perdida,,Pendiente: no interfaz iCOM; watchdog general no es diagnostico iCOM
+E-01,Pérdida de alimentación principal,Por definir (ej. Alim_Principal_Falla),Contacto/relé de supervisión eléctrica,Señal de alimentación principal = 0,External_MainsAvailable,Contacto simulado inyectable; en este modo no se resuelve bateria
+E-02,Voltaje fuera de rango,Por definir (ej. Voltaje_Fuera_Rango),Medición de voltaje,Límites por definir según tensión nominal,,Pendiente: medicion electrica y nominales
+E-03,Corriente elevada / sobrecorriente,Por definir (ej. Corriente_Alta),Medición de corriente,Límite por definir según corriente nominal,,Pendiente: medicion electrica y nominales
+UPS-01,UPS operando con batería,Por definir (ej. UPS_En_Bateria),Estado de UPS,Estado de batería = 1,,Disponible solo en replay historico; NO enlazar a modo externo
+UPS-02,Batería de UPS baja,Por definir (ej. UPS_Bateria_Baja),Porcentaje/estado de batería,Umbral según fabricante y autonomía requerida,,Disponible solo en replay historico; umbral por confirmar
+UPS-03,Falla de UPS,Por definir (ej. UPS_Falla),Estado de falla de UPS,Estado de falla = 1,,Pendiente: diagnostico UPS en modo externo
+SAF-01,Alarma de humo / incendio,Por definir (ej. Incendio_Detectado),Contacto de panel de detección de incendio,Señal de incendio = 1,External_Smoke,Contacto de prueba simulado; no sistema de incendio ni acciones automaticas
+SAF-02,Detección de fuga de agua,Por definir (ej. Fuga_Agua),Sensor de fuga cerca de climatización/tuberías,Sensor de fuga = 1,,Pendiente: sensor de fuga y alcance

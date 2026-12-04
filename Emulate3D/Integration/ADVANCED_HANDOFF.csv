@@ -1,0 +1,26 @@
+Signal,Current source,Future owner/source,Future destination,Type,Current update,Direction and purpose,Current status
+Outdoor_C,weather_1h.csv synthetic hourly held,FactoryTalk Optix REST weather adapter,Optix control context and historical trend,REAL,1 hour,Context read; current outside temperature in C,SIMULATED ONLY
+Weather_Source,weather_1h.csv SYNTHETIC_PROFILE,FactoryTalk Optix REST adapter,Historian provenance,STRING,1 hour,Context read; source identity,SIMULATED ONLY
+Total_IT_kW,racks_1s.csv room model,Emulate3D or metered rack PDUs,Optix trend and control context,REAL,1 second,Measurement read; current total IT load,SIMULATED ONLY
+Forecast_IT_kW_15min,plc_500ms.csv scheduled load forecast,Optix analytics or external scheduler,Optix feedforward calculation,REAL,500 ms held from 1 second source,Context read; forecast 15 minutes ahead,SIMULATED ONLY
+Room_Cold_Aisle_C,racks_1s.csv room model,Emulate3D sensor model,Optix and controller,REAL,1 second,Measurement read; indoor thermal feedback,SIMULATED ONLY
+RACK1_Inlet_Top_C,racks_1s.csv room model,Emulate3D sensor model,Optix alarm and trend,REAL,1 second,Measurement read; rack inlet temperature; repeat for racks 2 to 4,SIMULATED ONLY
+HVAC_Supply_Setpoint_C,racks_1s.csv comparison policy,Optix supervisory calculation and approved PlantPAx strategy,ControlLogix command boundary,REAL,1 second,Calculated command; supply air target in C,SIMULATED ONLY
+CRAC_Setpoint_Anticipativo,plc_500ms.csv scenario calculation,Optix supervisory calculation,ControlLogix command boundary,REAL,500 ms,Calculated command; return air target in C,SIMULATED ONLY
+HVAC1_VFD_Speed_Ref,plc_500ms.csv scenario command,ControlLogix PlantPAx,Emulate3D or VFD,REAL,500 ms,Command write; fan speed percent; repeat for HVAC 2,SIMULATED ONLY
+HVAC_Active_Unit,plc_500ms.csv scenario state,ControlLogix PlantPAx,Optix and Emulate3D,INT,500 ms,Status read; 0 none 1 duty 2 standby,SIMULATED ONLY
+HVAC1_VFD_Error,alarms_100ms.csv scenario event,ControlLogix PlantPAx,Optix alarm,BOOL,100 ms,Alarm read; repeat for HVAC 2,SIMULATED ONLY
+UPS_Battery_SOC_pct,ups_1s.csv scenario model,UPS meter or emulator,Optix energy and resilience trend,REAL,1 second,Measurement read; battery charge percent,SIMULATED ONLY
+Indoor_Feedback_Max_Rack_Inlet_C,control_comparison_1min.csv counterfactual,Offline MATLAB/analysis owner,Evaluation report,REAL,1 minute,Offline comparison output; never write to PLC,OFFLINE ONLY
+Anticipatory_Max_Rack_Inlet_C,control_comparison_1min.csv counterfactual,Offline MATLAB/analysis owner,Evaluation report,REAL,1 minute,Offline comparison output; never write to PLC,OFFLINE ONLY
+Room_Access_Granted,security_1s.csv scripted access input,Approved access controller or emulator,Optix and Emulate3D,BOOL,1 second,Status read; authorization interval,SIMULATED ONLY
+Room_Access_Denied,security_1s.csv scripted access input,Approved access controller or emulator,Optix access history,BOOL,1 second,Status read; denied credential attempt,SIMULATED ONLY
+Room_Door_Open,security_1s.csv simulated contact,Door contact or emulator,Optix and Emulate3D,BOOL,1 second,Measurement read; 1 open and 0 closed,SIMULATED ONLY
+Room_Door_Forced,security_1s.csv derived condition,Approved access controller strategy,Optix alarm,BOOL,1 second,Condition read; open without authorization,SIMULATED ONLY
+Room_Access_Alarm_Latched,security_1s.csv simulated latch,Approved access controller strategy,Optix alarm and Emulate beacon,BOOL,1 second,Alarm read; reset requires cleared forced-door input,SIMULATED ONLY
+Room_Smoke_Test_Active,security_1s.csv scripted detector test,Approved detector test interface or emulator,Optix test history and Emulate indicator,BOOL,1 second,Test-state read; not a physical fire command,SIMULATED ONLY
+Room_Smoke_Alarm_Latched,security_1s.csv simulated latch,Approved fire monitoring interface,Optix alarm and Emulate beacon,BOOL,1 second,Alarm read; reset requires cleared detector input,SIMULATED ONLY
+Room_Alarm_Ack_Request,security_1s.csv scripted one-second request,Authenticated operator through approved HMI,Approved alarm state logic,BOOL,1 second,Future command intent; current replay only reads scripted input,SIMULATED ONLY
+Room_Alarm_Reset_Request,security_1s.csv scripted one-second request,Authenticated operator through approved HMI,Approved alarm state logic,BOOL,1 second,Future command intent; reject while initiating input remains active,SIMULATED ONLY
+Room_Alarm_Acknowledged,security_1s.csv simulated state,Approved alarm strategy,Optix and Emulate beacon,BOOL,1 second,Status read; acknowledgement does not clear alarm latch,SIMULATED ONLY
+Room_Annunciator_Active,security_1s.csv simulated state,Approved alarm strategy,Optix and Emulate beacon,BOOL,1 second,Status read; active unacknowledged alarm; no physical sounder binding,SIMULATED ONLY

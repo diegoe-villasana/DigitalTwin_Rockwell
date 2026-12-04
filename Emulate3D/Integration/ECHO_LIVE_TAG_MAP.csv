@@ -1,0 +1,23 @@
+Emulate measurement or actuator,Actual Echo tag,Direction,Units,Notes
+Room cold aisle temperature,Program:Prog_Termico.Temp_PV,EMULATE_TO_ECHO,C,Same inlet temperature as native Temp_PV; return separately mapped
+Room humidity,Program:Prog_Termico.Humedad_PV,EMULATE_TO_ECHO,percent RH,Actual spelling verified online
+Temperature measurement unavailable,Program:Prog_Termico.Falla_SensorTemp,EMULATE_TO_ECHO,BOOL,Also asserted by bridge on Stop or stale input when Echo reachable
+Humidity measurement unavailable,Program:Prog_Termico.Falla_SensorHum,EMULATE_TO_ECHO,BOOL,Also asserted by bridge on Stop or stale input when Echo reachable
+Total IT load,Program:Prog_Termico.Carga_Real,EMULATE_TO_ECHO,kW,Sum of four local rack loads
+Rack 1 IT load,DataCenter_Racks[0].RACK_Carga_kW,EMULATE_TO_ECHO,kW,Array verified online
+Rack 2 IT load,DataCenter_Racks[1].RACK_Carga_kW,EMULATE_TO_ECHO,kW,Array verified online
+Rack 3 IT load,DataCenter_Racks[2].RACK_Carga_kW,EMULATE_TO_ECHO,kW,Array verified online
+Rack 4 IT load,DataCenter_Racks[3].RACK_Carga_kW,EMULATE_TO_ECHO,kW,Array verified online
+Room smoke input,DataCenter_Racks[0..3].RACK_Alarma_Humo,EMULATE_TO_ECHO,BOOL,Same local smoke scenario sent to all four racks
+Mains available,Program:Prog_Termico.Alimentacion_Principal,EMULATE_TO_ECHO,BOOL,Local mains test state; not a live UPS model
+CRAC return temperature,Equipo_CRAC.CRAC_Temp_Retorno,EMULATE_TO_ECHO,C,Load weighted rack exhaust
+CRAC supply temperature,Equipo_CRAC.CRAC_Temp_Sum,EMULATE_TO_ECHO,C,Reduced thermal model
+HVAC1 actual running,Equipo_CRAC.CRAC_Status,EMULATE_TO_ECHO,BOOL,Actual modeled speed greater than 1 percent
+HVAC1 actual running,VDF_PowerFlex755.VFD_Status,EMULATE_TO_ECHO,BOOL,Actual modeled speed greater than 1 percent
+HVAC1 available,VDF_PowerFlex755.VFD_Ready,EMULATE_TO_ECHO,BOOL,Inverse of local HVAC1 fault
+HVAC1 fault,VDF_PowerFlex755.VFD_Error,EMULATE_TO_ECHO,BOOL,Local HVAC1 fault
+HVAC1 fan command,Program:Prog_Termico.VFD_Cmd,ECHO_TO_EMULATE,Hz,Actual PIDE CVEU scaled 0..60 Hz into 0..100 percent; positive command runs HVAC1
+Temperature setpoint,Program:Prog_Termico.Temp_SP,HMI_PARAMETER,C,Initialized to 22 only if outside actual PIDE limits 18..30; thereafter HMI owns it
+Predicted load,Program:Prog_Termico.Carga_Pred,NOT_WRITTEN,kW,Reserved for teammates predictor; no fabricated predictions
+Independent HVAC2 command,,UNBOUND,,Loaded PLC program has one command only; HVAC2 remains off
+UPS electrical and generator measurements,,UNBOUND,,No live electrical plant in this mode; never send historical replay as live telemetry

@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "endpoint": "192.168.10.10/0",
+  "expected_serial": "601fb74b",
+  "expected_name": "DataCenter",
+  "period_s": 0.25,
+  "supply_temperature_c": 18.0,
+  "temperature_source": "inlet",
+  "command_tag": "Program:Prog_Termico.VFD_Cmd",
+  "full_scale_hz": 60.0,
+  "initialize_invalid_setpoint_c": 22.0,
+  "note": "Direct PIDE output binding. HVAC1 only; independent HVAC2 command and PLC-controlled redundancy are not present in the loaded program. No PLC logic downloads."
+}
